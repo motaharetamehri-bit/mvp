@@ -1,95 +1,2067 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f2e9"><title>همراه‌رو | با خیال راحت برو</title>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
-:root{--g:#315b4c;--g2:#477361;--sage:#e5ede2;--cream:#f5f2e9;--paper:#fffefa;--ink:#293b33;--muted:#7b8980;--line:#e7e6dc;--gold:#e6c99c;--red:#a64e46;--shadow:0 12px 35px #314c3b0d}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);font-family:Vazirmatn,Tahoma,sans-serif;color:var(--ink);line-height:1.8;font-size:15px}body.large{font-size:18px}body.high{--cream:#fff;--paper:#fff;--ink:#111;--muted:#444;--line:#999;--sage:#e2e2e2}
-button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d59a5e;outline-offset:2px}
-.app{max-width:1120px;margin:auto;min-height:100vh;padding-bottom:100px}.top{display:flex;justify-content:space-between;align-items:center;padding:18px 28px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:21px}.mark{width:42px;height:42px;border-radius:15px;background:var(--g);color:#fff;display:grid;place-items:center;font-size:23px}.topright{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}.avatar{width:42px;height:42px;border-radius:50%;background:#e8dfce;color:var(--g);font-weight:800;display:grid;place-items:center}.iconbtn{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:8px 12px;color:var(--g)}
-main{padding:8px 28px}.view{display:none}.view.active{display:block}.greeting{display:flex;justify-content:space-between;align-items:center;margin:10px 0 22px}.greeting h1{font-size:28px;margin:0 0 3px}.greeting p{color:var(--muted);margin:0;font-size:14px}.date{font-size:12px;color:var(--muted)}
-.hero{background:var(--g);color:white;border-radius:27px;padding:27px 30px;display:grid;grid-template-columns:1fr 200px;gap:12px;align-items:center;min-height:215px;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;width:270px;height:270px;border:1px solid #ffffff24;border-radius:50%;left:-85px;top:-105px;box-shadow:0 0 0 28px #ffffff0b,0 0 0 58px #ffffff08}.hero h2{font-size:26px;margin:0 0 5px}.hero p{margin:0 0 17px;color:#dce8df;font-size:14px}.heroart{font-size:108px;text-align:center;z-index:1}.cta{background:#f5e8d1;color:#465b4d;padding:12px 20px;border-radius:13px;font-weight:800;box-shadow:0 4px 0 #c6b99e}
-.sectiontitle{display:flex;align-items:center;justify-content:space-between;margin:26px 0 11px}.sectiontitle h3{margin:0;font-size:18px}.textbtn{background:transparent;color:var(--g2);font-weight:800;padding:6px}
-.destinations{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.dest{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:15px;text-align:right;min-height:105px;color:var(--ink);transition:.15s}.dest:hover{transform:translateY(-2px);border-color:#b9cbbd}.dest .emoji{font-size:25px;display:block}.dest b{font-size:14px}.dest small{display:block;color:var(--muted);font-size:11px}
-.tip,.notice{display:flex;gap:11px;align-items:center;background:#eee9dc;border-radius:15px;padding:13px 16px;margin-top:18px;color:#59685e;font-size:13px}.tip span{font-size:23px}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:#fffefaed;backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:10}.bottominner{max-width:700px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);padding:7px 8px calc(7px + env(safe-area-inset-bottom))}.tab{background:none;color:#89928b;display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px;font-size:11px}.tab .ico{font-size:22px;line-height:1.4}.tab.active{color:var(--g);font-weight:800}
-.panel{max-width:780px;margin:10px auto;background:var(--paper);border:1px solid var(--line);border-radius:23px;padding:23px;box-shadow:var(--shadow)}.panel h1{font-size:24px;margin:0}.intro{color:var(--muted);font-size:13px;margin:3px 0 20px}.back{background:transparent;color:var(--g);font-weight:800;padding:0 0 10px}
-.steps{display:flex;gap:7px;margin:0 0 21px}.steps i{height:5px;border-radius:10px;background:#e8e7de;flex:1}.steps i.on{background:var(--g2)}
-.field{margin:13px 0}.field label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe2d9;background:#fff;border-radius:12px;padding:12px 13px;min-height:49px;outline:none;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--g2);box-shadow:0 0 0 3px #315b4c12}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.btnrow{display:flex;gap:9px;margin-top:20px}.mainbtn{background:var(--g);color:white;border-radius:13px;padding:12px 19px;font-weight:800;flex:1}.lightbtn{background:var(--sage);color:var(--g);border-radius:13px;padding:12px 17px;font-weight:800}.danger{background:#f8e9e6;color:var(--red);border-radius:12px;padding:10px 14px;font-weight:800}
-.choicegrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{border:1px solid var(--line);background:#fff;border-radius:14px;padding:12px;text-align:right;color:var(--ink)}.choice.selected{border:2px solid var(--g2);background:#f0f5ef}.choice b{display:block}.choice small{color:var(--muted)}
-.confirmbox{background:#f0f4ed;border-radius:15px;padding:14px;margin-top:12px}.confirmrow{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #dfe7dd;font-size:13px}.confirmrow:last-child{border:0}.confirmrow span{color:var(--muted)}
-.pill{background:#f4e7cd;color:#5a604d;padding:5px 11px;border-radius:20px;font-size:11px;font-weight:800;display:inline-block}.tripbanner{background:var(--g);color:white;border-radius:19px;padding:19px;margin-bottom:14px}.tripbanner small{color:#dbe8df}.tripbanner h2{margin:2px 0;font-size:22px}.map{height:175px;background:#e9eee5;border-radius:16px;overflow:hidden;margin:14px 0}.map svg{width:100%;height:100%}.driver{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.driverpic{width:50px;height:50px;background:#e6e9dc;border-radius:15px;display:grid;place-items:center;font-size:25px}.driverinfo{flex:1}.driverinfo b{display:block}.driverinfo small{color:var(--muted)}.plate{background:#f1eee5;border-radius:9px;padding:5px 9px;font-size:12px}
-.timeline{display:flex;gap:3px;margin:17px 0}.point{flex:1;text-align:center;color:#a1aaa2;font-size:10px;line-height:1.5}.point .bubble{width:25px;height:25px;border-radius:50%;background:#e8ebe4;margin:0 auto 5px;display:grid;place-items:center}.point.done{color:var(--g);font-weight:800}.point.done .bubble{background:var(--g);color:white}
-.listitem{display:flex;align-items:center;gap:11px;padding:13px 0;border-bottom:1px solid var(--line)}.listitem:last-child{border:0}.listicon{width:43px;height:43px;border-radius:14px;background:#edf1e9;display:grid;place-items:center;font-size:21px;flex-shrink:0}.listbody{flex:1;min-width:0}.listbody b{display:block}.listbody small{color:var(--muted);font-size:12px}.empty{text-align:center;padding:30px 12px;color:var(--muted)}.empty span{display:block;font-size:40px;margin-bottom:5px}
-.notice{display:block;background:#f5eddd;color:#796342}.subtle{font-size:12px;color:var(--muted)}.settingrow{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.settingrow:last-child{border:0}.switch{accent-color:var(--g);width:20px;height:20px}
-.toast{position:fixed;top:15px;left:50%;transform:translate(-50%,-20px);background:#263e33;color:#fff;padding:10px 18px;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:30;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}
-@media(max-width:650px){.top{padding:14px 16px}main{padding:5px 14px}.greeting h1{font-size:23px}.hero{grid-template-columns:1fr 100px;padding:20px 17px;min-height:175px;border-radius:21px}.hero h2{font-size:21px}.heroart{font-size:73px}.destinations{gap:7px}.dest{padding:11px 9px;min-height:100px}.dest b{font-size:12px}.panel{padding:18px 15px;margin:5px auto}.panel h1{font-size:21px}.date{display:none}.grid2{gap:8px}}
-</style></head>
-<body><div class="toast" id="toast" role="status"></div><div class="app">
-<header class="top"><div class="brand"><div class="mark">ر</div>همراه‌رو</div><div class="topright"><span>با خیال راحت برو</span><button class="avatar" aria-label="تنظیمات حساب" onclick="go('profile')" id="avatar">م</button></div></header>
-<main>
-<section class="view active" id="home">
-<div class="greeting"><div><h1 id="welcome">سلام، روزتون بخیر 🌿</h1><p>برای سفر امروزتون کمکتون می‌کنیم.</p></div><div class="date" id="today"></div></div>
-<div class="hero"><div><h2>کجا می‌خواهید بروید؟</h2><p>فقط چند قدم تا ثبت درخواست سفر فاصله دارید.</p><button class="cta" onclick="startBooking()">درخواست خودرو ←</button></div><div class="heroart">🚕</div></div>
-<div class="sectiontitle"><h3>مقصدهای پرکاربرد</h3><span class="subtle">شروع سریع</span></div>
-<div class="destinations"><button class="dest" onclick="quickDest('درمانگاه مرکزی')"><span class="emoji">🏥</span><b>درمانگاه</b><small>مراجعه پزشکی</small></button><button class="dest" onclick="quickDest('فروشگاه محله')"><span class="emoji">🛍️</span><b>خرید روزانه</b><small>فروشگاه و بازار</small></button><button class="dest" onclick="quickDest('خانه خانواده')"><span class="emoji">🏡</span><b>خانه خانواده</b><small>دیدار عزیزان</small></button></div>
-<div class="sectiontitle"><h3>آخرین سفر</h3><button class="textbtn" onclick="go('history')">همه سفرها ←</button></div><div id="homeTrip" class="empty"><span>🌱</span>هنوز سفری ثبت نشده است.</div>
-<div class="tip"><span>💚</span><div><b>همراه شما هستیم</b><br>هنگام ثبت سفر می‌توانید کمک موردنیازتان را مشخص کنید.</div></div>
-</section>
-<section class="view" id="booking"><div class="panel"><button class="back" onclick="go('home')">→ بازگشت به خانه</button><div class="steps"><i id="s1" class="on"></i><i id="s2"></i><i id="s3"></i></div>
-<div id="step1"><h1>مشخصات سفر</h1><p class="intro">مبدأ و مقصد را وارد کنید.</p>
-<div class="field"><label for="origin">از کجا سوار می‌شوید؟</label><input id="origin" placeholder="مثلاً منزل، خیابان بهار، پلاک ۱۲"></div>
-<div class="field"><label for="destination">به کجا می‌روید؟</label><input id="destination" placeholder="مثلاً درمانگاه مرکزی"></div>
-<div class="grid2"><div class="field"><label for="rideDate">تاریخ حرکت</label><input id="rideDate" type="date"></div><div class="field"><label for="rideTime">ساعت حرکت</label><input id="rideTime" type="time" value="10:00"></div></div>
-<div class="field"><label for="distance">مسافت تقریبی (کیلومتر)</label><input id="distance" type="number" min="1" max="200" value="8"></div>
-<div class="btnrow"><button class="mainbtn" onclick="nextStep(2)">ادامه</button></div></div>
-<div id="step2" style="display:none"><h1>چه کمکی نیاز دارید؟</h1><p class="intro">گزینه مناسب را انتخاب کنید.</p>
-<div class="choicegrid" id="helpChoices"><button class="choice selected" data-v="بدون کمک ویژه" onclick="chooseHelp(this)">🙂<b>کمک خاصی لازم ندارم</b><small>سفر معمولی</small></button><button class="choice" data-v="کمک برای سوار و پیاده شدن" onclick="chooseHelp(this)">🤝<b>کمک برای سوار شدن</b><small>کمک کنار خودرو</small></button><button class="choice" data-v="همراهی تا داخل مقصد" onclick="chooseHelp(this)">🚶<b>همراهی تا مقصد</b><small>همراهی تا ورودی</small></button><button class="choice" data-v="واکر یا ویلچر" onclick="chooseHelp(this)">♿<b>واکر یا ویلچر</b><small>فضای مناسب لازم است</small></button></div>
-<div class="field"><label for="phone">شماره تماس مسافر یا همراه</label><input id="phone" type="tel" placeholder="شماره تماس (اختیاری)"></div><div class="field"><label for="notes">توضیح برای راننده</label><textarea id="notes" rows="2" placeholder="مثلاً لطفاً جلوی در ورودی توقف کنید..."></textarea></div>
-<div class="btnrow"><button class="lightbtn" onclick="nextStep(1)">قبلی</button><button class="mainbtn" onclick="nextStep(3)">ادامه</button></div></div>
-<div id="step3" style="display:none"><h1>بررسی و ثبت درخواست</h1><p class="intro">اطلاعات سفر را بررسی کنید.</p><div id="summary" class="confirmbox"></div><div class="notice">هزینه و راننده در این نسخه آزمایشی هستند و برای نمایش ساخته می‌شوند.</div><div class="btnrow"><button class="lightbtn" onclick="nextStep(2)">اصلاح</button><button class="mainbtn" onclick="confirmRide()">ثبت سفر نمایشی</button></div></div>
-</div></section>
-<section class="view" id="trip"><div class="panel"><div class="greeting"><div><h1>پیگیری سفر</h1><p>وضعیت درخواست شما</p></div><span class="pill" id="tripStatus">—</span></div><div id="tripContent" class="empty"><span>🚘</span>هنوز سفری ثبت نکرده‌اید.</div></div></section>
-<section class="view" id="history"><div class="panel"><h1>سفرهای من</h1><p class="intro">سفرهای ثبت‌شده در این دستگاه</p><div id="historyList" class="empty"><span>🧳</span>هنوز سفری ثبت نشده است.</div></div></section>
-<section class="view" id="family"><div class="panel"><h1>افراد مورد اعتماد</h1><p class="intro">اطلاعات نزدیکانتان را ثبت کنید تا در دسترس باشند.</p><form id="familyForm"><div class="field"><label for="fname">نام همراه</label><input id="fname" required placeholder="نام و نام خانوادگی"></div><div class="grid2"><div class="field"><label for="relation">نسبت</label><select id="relation"><option>فرزند</option><option>همسر</option><option>خواهر یا برادر</option><option>دوست</option><option>سایر</option></select></div><div class="field"><label for="fphone">شماره تماس</label><input id="fphone" required type="tel" placeholder="شماره تماس"></div></div><button class="mainbtn" style="width:100%">افزودن همراه</button></form><div class="sectiontitle"><h3>همراهان ثبت‌شده</h3></div><div id="familyList" class="empty">هنوز همراهی ثبت نشده است.</div></div></section>
-<section class="view" id="profile"><div class="panel"><h1>حساب و تنظیمات</h1><p class="intro">تنظیمات برای راحتی استفاده از همراه‌رو</p><div class="field"><label for="pname">نام شما</label><input id="pname" placeholder="نام شما"></div><div class="field"><label for="pphone">شماره تماس</label><input id="pphone" type="tel" placeholder="شماره تماس"></div><button class="mainbtn" style="width:100%" onclick="saveProfile()">ذخیره اطلاعات</button><div class="sectiontitle"><h3>دسترس‌پذیری</h3></div><div class="settingrow"><div><b>نوشته‌های درشت‌تر</b><div class="subtle">خوانایی بیشتر متن‌ها</div></div><input class="switch" id="largeText" type="checkbox" onchange="applySettings()"></div><div class="settingrow"><div><b>کنتراست بیشتر</b><div class="subtle">تفکیک بهتر نوشته‌ها و پس‌زمینه</div></div><input class="switch" id="highContrast" type="checkbox" onchange="applySettings()"></div><div class="sectiontitle"><h3>راهنما و پشتیبانی</h3></div><div class="listitem"><div class="listicon">☎️</div><div class="listbody"><b>تماس با پشتیبانی</b><small>در نسخه آزمایشی شماره واقعی تعریف نشده است.</small></div></div><div class="listitem"><div class="listicon">ℹ️</div><div class="listbody"><b>درباره همراه‌رو</b><small>نمونه اولیه خدمات درخواست خودرو برای سالمندان</small></div></div><div class="notice">اطلاعات این نمونه اولیه فقط در حافظه مرورگر همین دستگاه ذخیره می‌شود.</div><button class="danger" style="width:100%;margin-top:16px" onclick="clearDemo()">پاک کردن همه اطلاعات آزمایشی</button></div></section>
-</main>
-<nav class="bottom"><div class="bottominner"><button class="tab active" data-view="home"><span class="ico">⌂</span>خانه</button><button class="tab" data-view="booking"><span class="ico">＋</span>درخواست سفر</button><button class="tab" data-view="history"><span class="ico">◷</span>سفرها</button><button class="tab" data-view="family"><span class="ico">♡</span>همراهان</button><button class="tab" data-view="profile"><span class="ico">⚙</span>تنظیمات</button></div></nav>
-</div>
-<script>
-const $=id=>document.getElementById(id),KEY='hamrahro_functional_v2';
-let db=load(),help='بدون کمک ویژه',bookingDraft={},activeRideId=null;
-function load(){try{return JSON.parse(localStorage.getItem(KEY))||{rides:[],family:[],profile:{name:'',phone:'',large:false,high:false}}}catch(e){return{rides:[],family:[],profile:{name:'',phone:'',large:false,high:false}}}}
-function save(){localStorage.setItem(KEY,JSON.stringify(db))}
-function toast(s){let t=$('toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2300)}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function fa(n){return new Intl.NumberFormat('fa-IR').format(n)}
-function go(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('active',t.dataset.view===id));render();scrollTo({top:0,behavior:'smooth'})}
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{if(t.dataset.view==='booking')startBooking();else go(t.dataset.view)}));
-function startBooking(prefill={}){bookingDraft={};$('origin').value=prefill.origin||'';$('destination').value=prefill.destination||'';$('rideDate').value=prefill.date||new Date().toLocaleDateString('en-CA');$('rideTime').value=prefill.time||'10:00';$('distance').value=prefill.distance||8;$('phone').value=prefill.phone||db.profile.phone||'';$('notes').value=prefill.notes||'';help='بدون کمک ویژه';document.querySelectorAll('.choice').forEach(c=>c.classList.toggle('selected',c.dataset.v===help));nextStep(1);go('booking')}
-function quickDest(dest){startBooking({destination:dest})}
-function nextStep(n){if(n===2){if(!$('origin').value.trim()||!$('destination').value.trim()){toast('لطفاً مبدأ و مقصد را وارد کنید.');return}if($('origin').value.trim()===$('destination').value.trim()){toast('مبدأ و مقصد نباید یکسان باشند.');return}if(!$('rideDate').value||!$('rideTime').value){toast('تاریخ و ساعت را مشخص کنید.');return}if(new Date($('rideDate').value+'T'+$('rideTime').value)<new Date(Date.now()-60000)){toast('زمان سفر نمی‌تواند در گذشته باشد.');return}}
-if(n===3){let km=Math.max(1,Math.min(200,Number($('distance').value)||1)),fare=35000+km*9500+(help==='واکر یا ویلچر'?15000:0);bookingDraft={origin:$('origin').value.trim(),destination:$('destination').value.trim(),date:$('rideDate').value,time:$('rideTime').value,distance:km,help,phone:$('phone').value.trim(),notes:$('notes').value.trim(),fare};$('summary').innerHTML=[['مبدأ',bookingDraft.origin],['مقصد',bookingDraft.destination],['زمان',bookingDraft.date+' · '+bookingDraft.time],['مسافت',fa(km)+' کیلومتر'],['نوع همراهی',help],['هزینه تخمینی',fa(fare)+' تومان']].map(x=>`<div class="confirmrow"><span>${x[0]}</span><b>${esc(x[1])}</b></div>`).join('')}
-for(let i=1;i<=3;i++){$('step'+i).style.display=i===n?'block':'none';$('s'+i).classList.toggle('on',i<=n)}}
-function chooseHelp(el){document.querySelectorAll('.choice').forEach(c=>c.classList.remove('selected'));el.classList.add('selected');help=el.dataset.v}
-const stages=['در انتظار راننده','راننده در مسیر مبدأ','مسافر سوار شد','در مسیر مقصد','تکمیل‌شده'];
-function confirmRide(){let r={...bookingDraft,id:Date.now(),status:stages[0],driver:['علی رضایی','محمد کریمی','رضا احمدی'][Math.floor(Math.random()*3)],car:['پژو ۲۰۷','سمند سورن','تارا'][Math.floor(Math.random()*3)],plate:'ایران ۴۵ · ۷۸۳ الف ۲۱',eta:Math.floor(5+Math.random()*11),created:new Date().toISOString()};db.rides.push(r);activeRideId=r.id;save();toast('سفر نمایشی شما ثبت شد.');go('trip')}
-function currentRide(){return db.rides.find(r=>r.id===activeRideId)||db.rides.filter(r=>r.status!=='تکمیل‌شده'&&r.status!=='لغوشده').at(-1)||db.rides.at(-1)}
-function map(){return `<div class="map" aria-label="نقشه شماتیک مسیر"><svg viewBox="0 0 500 180" preserveAspectRatio="none"><path d="M-20 130Q80 25 190 100T360 65T520 15" fill="none" stroke="#fff" stroke-width="25"/><path d="M-20 130Q80 25 190 100T360 65T520 15" fill="none" stroke="#c7d4c6" stroke-width="2" stroke-dasharray="7 7"/><path d="M75 122Q150 77 245 92T415 40" fill="none" stroke="#477361" stroke-width="5" stroke-linecap="round"/><circle cx="75" cy="122" r="8" fill="#315b4c" stroke="white" stroke-width="3"/><circle cx="415" cy="40" r="8" fill="#d58b52" stroke="white" stroke-width="3"/></svg></div>`}
-function renderTrip(){let r=currentRide();if(!r){$('tripStatus').textContent='—';$('tripContent').innerHTML='<div class="empty"><span>🚘</span>هنوز سفری ثبت نکرده‌اید.</div>';return}$('tripStatus').textContent=r.status;$('tripContent').innerHTML=`<div class="tripbanner"><small>مقصد شما</small><h2>${esc(r.destination)}</h2><small>حرکت در ${esc(r.date)} ساعت ${esc(r.time)}</small></div>${map()}<div class="driver"><div class="driverpic">👨🏻</div><div class="driverinfo"><b>${esc(r.driver)}</b><small>${esc(r.car)} · راننده نمایشی همراه‌رو</small></div><span class="plate">${r.plate}</span></div><div class="confirmbox">${[['مبدأ',r.origin],['هزینه تخمینی',fa(r.fare)+' تومان'],['زمان رسیدن خودرو',fa(r.eta)+' دقیقه'],['نیاز به همراهی',r.help],['شماره تماس',r.phone||'ثبت نشده'],['توضیحات',r.notes||'ندارد']].map(x=>`<div class="confirmrow"><span>${x[0]}</span><b>${esc(x[1])}</b></div>`).join('')}</div><div class="timeline">${stages.map((s,i)=>`<div class="point ${i<=stages.indexOf(r.status)?'done':''}"><div class="bubble">${i<=stages.indexOf(r.status)?'✓':i+1}</div>${s}</div>`).join('')}</div>${r.status!=='تکمیل‌شده'&&r.status!=='لغوشده'?`<div class="btnrow"><button class="mainbtn" onclick="advanceRide()">ثبت مرحله بعدی</button><button class="danger" onclick="cancelRide(${r.id})">لغو سفر</button></div>`:`<div class="notice">این سفر ${r.status==='لغوشده'?'لغو شده':'به پایان رسیده'} است.</div><div class="btnrow"><button class="mainbtn" onclick="repeatRide(${r.id})">ثبت سفر مشابه</button></div>`}<div class="notice">این سفر کاملاً نمایشی است؛ راننده، قیمت، زمان و نقشه واقعی نیستند و هیچ خودرویی اعزام نشده است.</div>`}
-function advanceRide(){let r=currentRide();if(!r)return;r.status=stages[Math.min(stages.indexOf(r.status)+1,4)];save();render();toast('وضعیت سفر به‌روزرسانی شد.')}
-function cancelRide(id){if(!confirm('از لغو این سفر نمایشی مطمئن هستید؟'))return;let r=db.rides.find(x=>x.id===id);if(r){r.status='لغوشده';save();render();toast('سفر لغو شد.')} }
-function repeatRide(id){let r=db.rides.find(x=>x.id===id);if(r)startBooking(r)}
-function render(){renderTrip();let last=db.rides.at(-1);$('homeTrip').innerHTML=last?`<div class="listitem"><div class="listicon">🚕</div><div class="listbody"><b>${esc(last.destination)}</b><small>${esc(last.date)} · ${esc(last.status)}</small></div><button class="textbtn" onclick="activeRideId=${last.id};go('trip')">پیگیری</button></div>`:'<div class="empty"><span>🌱</span>هنوز سفری ثبت نشده است.</div>';$('historyList').innerHTML=db.rides.length?[...db.rides].reverse().map(r=>`<div class="listitem"><div class="listicon">${r.status==='لغوشده'?'✕':'🚕'}</div><div class="listbody"><b>${esc(r.origin)} ← ${esc(r.destination)}</b><small>${esc(r.date)} · ${esc(r.time)} · ${esc(r.status)}</small></div><button class="textbtn" onclick="activeRideId=${r.id};go('trip')">جزئیات</button></div>`).join(''):'<div class="empty"><span>🧳</span>هنوز سفری ثبت نشده است.</div>';$('familyList').innerHTML=db.family.length?db.family.map((f,i)=>`<div class="listitem"><div class="listicon">♡</div><div class="listbody"><b>${esc(f.name)}</b><small>${esc(f.relation)} · ${esc(f.phone)}</small></div><button class="textbtn" onclick="editFamily(${i})">ویرایش</button><button class="textbtn" onclick="removeFamily(${i})">حذف</button></div>`).join(''):'<div class="empty">هنوز همراهی ثبت نشده است.</div>'}
-$('familyForm').addEventListener('submit',e=>{e.preventDefault();db.family.push({name:$('fname').value.trim(),relation:$('relation').value,phone:$('fphone').value.trim()});save();e.target.reset();render();toast('همراه اضافه شد.')});
-function editFamily(i){let f=db.family[i],name=prompt('نام همراه',f.name);if(name===null)return;let phone=prompt('شماره تماس',f.phone);if(phone===null)return;f.name=name.trim()||f.name;f.phone=phone.trim()||f.phone;save();render();toast('اطلاعات ویرایش شد.')}
-function removeFamily(i){if(!confirm('این همراه حذف شود؟'))return;db.family.splice(i,1);save();render();toast('همراه حذف شد.')}
-function saveProfile(){db.profile.name=$('pname').value.trim();db.profile.phone=$('pphone').value.trim();save();applyProfile();toast('اطلاعات ذخیره شد.')}
-function applyProfile(){$('welcome').textContent=db.profile.name?`سلام ${db.profile.name} عزیز 🌿`:'سلام، روزتون بخیر 🌿';$('avatar').textContent=db.profile.name?db.profile.name[0]:'م';$('pname').value=db.profile.name;$('pphone').value=db.profile.phone}
-function applySettings(){db.profile.large=$('largeText').checked;db.profile.high=$('highContrast').checked;save();document.body.classList.toggle('large',db.profile.large);document.body.classList.toggle('high',db.profile.high)}
-function clearDemo(){if(!confirm('تمام سفرها، همراهان و تنظیمات ذخیره‌شده پاک شوند؟'))return;db={rides:[],family:[],profile:{name:'',phone:'',large:false,high:false}};activeRideId=null;save();applyProfile();$('largeText').checked=false;$('highContrast').checked=false;applySettings();render();toast('اطلاعات آزمایشی پاک شد.')}
-let now=new Date();$('today').textContent=now.toLocaleDateString('fa-IR',{weekday:'long',month:'long',day:'numeric'});$('rideDate').min=now.toLocaleDateString('en-CA');applyProfile();$('largeText').checked=!!db.profile.large;$('highContrast').checked=!!db.profile.high;applySettings();render();
-</script></body></html>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>سامانه هوشمند کتابخانه مرکزی | نمونه اولیه (MVP)</title>
+  <style>
+
+    @font-face {
+      font-family: Vazirmatn;
+      src: url("fonts/Vazirmatn-Regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: Vazirmatn;
+      src: url("fonts/Vazirmatn-Bold.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --ink: #1c2b26;
+      --muted: #5e6a64;
+      --paper: #f3efe6;
+      --card: #fffdf9;
+      --line: #e3d8c8;
+      --green: #1d5c4a;
+      --green-deep: #12382e;
+      --gold: #a87432;
+      --gold-soft: #f4e6cf;
+      --chip: #eef4f1;
+      --shadow: 0 14px 40px rgba(28, 43, 38, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Vazirmatn, Tahoma, sans-serif;
+      background:
+        radial-gradient(900px 420px at 100% -10%, rgba(168, 116, 50, 0.16), transparent 60%),
+        radial-gradient(700px 380px at -10% 0%, rgba(29, 92, 74, 0.12), transparent 55%),
+        var(--paper);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+
+    .wrap { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+
+    header {
+      background: var(--green-deep);
+      color: #f7f3ea;
+      padding: 28px 0 26px;
+      border-bottom: 4px solid var(--gold);
+    }
+    .kicker {
+      display: inline-block;
+      background: rgba(247, 243, 234, 0.12);
+      border: 1px solid rgba(247, 243, 234, 0.22);
+      color: #f4e6cf;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.45; font-weight: 700; }
+    header p { margin: 0; color: #d7e4de; line-height: 1.9; font-size: 15px; }
+    .meta { margin-top: 14px; color: #c9ddd4; font-size: 13.5px; line-height: 1.8; }
+
+    main { padding: 28px 0 56px; }
+
+    .note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-right: 4px solid var(--gold);
+      border-radius: 16px;
+      padding: 14px 16px;
+      color: var(--muted);
+      line-height: 1.9;
+      font-size: 14.5px;
+      box-shadow: var(--shadow);
+    }
+    .note strong { color: var(--ink); }
+
+    .search-panel {
+      margin-top: 18px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    label { display: block; font-weight: 700; margin-bottom: 8px; }
+    .row { display: flex; gap: 10px; }
+    input[type="search"] {
+      flex: 1;
+      font: inherit;
+      font-size: 17px;
+      border: 1.5px solid #d9cdb8;
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px 16px;
+      color: var(--ink);
+      outline: none;
+    }
+    input[type="search"]:focus { border-color: var(--green); box-shadow: 0 0 0 4px rgba(29, 92, 74, 0.12); }
+    button {
+      font: inherit;
+      font-weight: 700;
+      border: 0;
+      border-radius: 14px;
+      padding: 0 18px;
+      cursor: pointer;
+      background: var(--green);
+      color: white;
+    }
+    button.ghost {
+      background: transparent;
+      color: var(--green);
+      border: 1.5px solid #c9ddd4;
+    }
+    button:hover { filter: brightness(1.05); }
+
+    .hints { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .hints span { color: var(--muted); font-size: 13px; align-self: center; }
+    .hint {
+      font: inherit;
+      background: var(--chip);
+      color: var(--green-deep);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin: 18px 2px 12px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 14px;
+    }
+    .mark {
+      width: 92px;
+      height: 118px;
+      border-radius: 12px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-start;
+      padding: 10px;
+      color: white;
+      font-weight: 700;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .card h2 { margin: 6px 0 4px; font-size: 20px; line-height: 1.5; }
+    .by { margin: 0; color: var(--muted); font-size: 14px; }
+    .desc { margin: 8px 0 0; line-height: 1.85; font-size: 14.5px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .tag {
+      background: var(--gold-soft);
+      color: #6d4b16;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 12.5px;
+    }
+    .tag.soft { background: var(--chip); color: var(--green-deep); }
+    .foot {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .bar {
+      margin-top: 10px;
+      height: 7px;
+      background: #efe7da;
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .bar > i {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--green));
+      border-radius: inherit;
+    }
+    .empty {
+      background: var(--card);
+      border: 1px dashed #d9cdb8;
+      border-radius: 16px;
+      padding: 28px 16px;
+      text-align: center;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+    footer {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+      padding-bottom: 8px;
+    }
+    @media (max-width: 680px) {
+      header h1 { font-size: 24px; }
+      .row { flex-direction: column; }
+      button, button.ghost { padding: 12px 16px; }
+      .card { grid-template-columns: 72px 1fr; }
+      .mark { width: 72px; height: 96px; }
+    }
+  
+
+    /* ===== افزوده‌های ماکت کامل محصول ===== */
+    [hidden] { display: none !important; }
+    .btn { padding: 10px 16px; border-radius: 12px; font-size: 14px; }
+    .btn.sm { padding: 6px 12px; font-size: 13px; border-radius: 10px; }
+    .btn.gold { background: var(--gold); }
+    .btn.danger { background: #a13d3d; }
+    .btn:disabled { background: #cfc6b6; cursor: not-allowed; filter: none; }
+
+    /* ورود */
+    #login-view { min-height: 100vh; display: grid; place-items: center; padding: 20px; }
+    .login-card {
+      width: min(900px, 100%); display: grid; grid-template-columns: 1fr 1fr;
+      background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+      overflow: hidden; box-shadow: var(--shadow);
+    }
+    .login-brand {
+      background: var(--green-deep); color: #f7f3ea; padding: 36px 32px;
+      border-left: 4px solid var(--gold); display: flex; flex-direction: column; justify-content: center;
+    }
+    .login-brand h1 { font-size: 26px; line-height: 1.6; margin: 10px 0 10px; }
+    .login-brand p { color: #d7e4de; line-height: 1.9; font-size: 14.5px; margin: 0 0 14px; }
+    .login-brand .meta { font-size: 13px; }
+    .login-form { padding: 36px 32px; display: flex; flex-direction: column; justify-content: center; }
+    .login-form h2 { margin: 0 0 18px; font-size: 22px; }
+    .field {
+      width: 100%; font: inherit; font-size: 16px; border: 1.5px solid #d9cdb8; background: #fff;
+      border-radius: 12px; padding: 12px 14px; color: var(--ink); outline: none; margin-bottom: 14px;
+    }
+    .field:focus { border-color: var(--green); box-shadow: 0 0 0 4px rgba(29, 92, 74, 0.12); }
+    .err { color: #a13d3d; font-size: 14px; min-height: 22px; margin-bottom: 6px; }
+    .demo {
+      margin-top: 18px; background: var(--gold-soft); border-radius: 14px; padding: 12px 14px;
+      font-size: 13.5px; line-height: 2; color: #5a3f12;
+    }
+    .demo code { background: #fff; padding: 1px 8px; border-radius: 8px; direction: ltr; display: inline-block; }
+    .demo .quick { display: flex; gap: 8px; margin-top: 6px; }
+
+    /* هدر برنامه */
+    .topbar { background: var(--green-deep); color: #f7f3ea; border-bottom: 4px solid var(--gold); position: sticky; top: 0; z-index: 20; }
+    .topbar .wrap { display: flex; align-items: center; gap: 16px; padding: 12px 0; flex-wrap: wrap; }
+    .logo { font-weight: 700; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+    .logo i { font-style: normal; background: var(--gold); width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; }
+    .nav { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+    .nav button { background: transparent; color: #d7e4de; padding: 8px 14px; border-radius: 10px; font-weight: 400; }
+    .nav button.on { background: rgba(247, 243, 234, 0.14); color: #fff; font-weight: 700; }
+    .who { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+    .role { background: var(--gold-soft); color: #6d4b16; border-radius: 999px; padding: 2px 10px; font-size: 12.5px; }
+    .who button { background: rgba(247, 243, 234, 0.12); padding: 7px 12px; border-radius: 10px; font-size: 13px; }
+
+    .hero { padding: 22px 0 0; }
+    .hero h1 { margin: 0 0 6px; font-size: 26px; }
+    .hero p { margin: 0; color: var(--muted); line-height: 1.9; }
+    .page-title { margin: 6px 0 14px; font-size: 22px; }
+
+    .pct { font-size: 12.5px; color: var(--green-deep); font-weight: 700; margin-top: 8px; }
+    .actions { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .status-ok { color: #1d5c4a; } .status-no { color: #a13d3d; }
+
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 18px; }
+    .stat { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; box-shadow: var(--shadow); }
+    .stat b { display: block; font-size: 28px; color: var(--green); }
+    .stat span { color: var(--muted); font-size: 13.5px; }
+    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; box-shadow: var(--shadow); margin-bottom: 18px; }
+    .panel h3 { margin: 0 0 12px; font-size: 18px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 12px; }
+    .form-grid .full { grid-column: 1 / -1; }
+    .tbl-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: right; padding: 10px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+    th { color: var(--muted); font-weight: 700; }
+    .log li { padding: 6px 0; border-bottom: 1px dashed var(--line); font-size: 14px; }
+    .log { list-style: none; margin: 0; padding: 0; }
+    #toast {
+      position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--green-deep);
+      color: #fff; padding: 10px 18px; border-radius: 12px; font-size: 14px; z-index: 50; box-shadow: var(--shadow);
+    }
+    @media (max-width: 720px) {
+      .login-card { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .form-grid { grid-template-columns: 1fr; }
+    }
+    .admin-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; align-items: start; }
+    textarea.field { resize: vertical; }
+    .swatches { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .sw { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1.5px #cdbfa8; cursor: pointer; padding: 0; }
+    .sw.on { box-shadow: 0 0 0 3px var(--green-deep); }
+    .chipbox { border: 1.5px solid #d9cdb8; background: #fff; border-radius: 12px; padding: 8px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; min-height: 48px; }
+    .chipbox:focus-within { border-color: var(--green); box-shadow: 0 0 0 4px rgba(29, 92, 74, 0.12); }
+    #chips { display: contents; }
+    .chip { background: var(--chip); color: var(--green-deep); border-radius: 999px; padding: 3px 4px 3px 10px; font-size: 13px; display: inline-flex; gap: 6px; align-items: center; }
+    .chip b { cursor: pointer; background: #d4e3dc; width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; }
+    #k-input { flex: 1; min-width: 140px; border: 0; outline: 0; font: inherit; font-size: 14px; background: transparent; }
+    .prev-label { font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+    .panel .card { box-shadow: none; }
+    @media (max-width: 720px) { .admin-grid { grid-template-columns: 1fr; } }
+    .ask-btn { background: var(--gold); color: #fff; padding: 8px 14px; border-radius: 12px; font-size: 14px; animation: pulse 2.4s infinite; }
+    @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(168,116,50,.5); } 50% { box-shadow: 0 0 0 8px rgba(168,116,50,0); } }
+    .chat { position: fixed; left: 20px; bottom: 20px; width: min(390px, calc(100vw - 24px)); height: min(590px, 82vh); z-index: 40;
+      background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 20px 60px rgba(28,43,38,.28); display: flex; flex-direction: column; overflow: hidden; }
+    .chat-head { background: var(--green-deep); color: #fff; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--gold); }
+    .chat-head small { display: block; color: #c9ddd4; font-size: 12px; font-weight: 400; }
+    .chat-head button { background: rgba(255,255,255,.14); width: 30px; height: 30px; border-radius: 50%; padding: 0; font-size: 18px; }
+    .chat-body { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .msg { max-width: 92%; padding: 10px 13px; border-radius: 14px; font-size: 14px; line-height: 1.9; }
+    .msg.me { align-self: flex-start; background: var(--green); color: #fff; border-bottom-right-radius: 4px; }
+    .msg.bot { align-self: flex-end; background: var(--chip); color: var(--ink); border-bottom-left-radius: 4px; width: 100%; max-width: 100%; }
+    .dots span { display: inline-block; width: 7px; height: 7px; background: var(--green); border-radius: 50%; margin: 0 2px; animation: dot 1s infinite; }
+    .dots span:nth-child(2) { animation-delay: .2s; } .dots span:nth-child(3) { animation-delay: .4s; }
+    @keyframes dot { 0%,80%,100% { opacity: .25; } 40% { opacity: 1; } }
+    .rec { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-top: 8px; }
+    .rec.best { border-color: var(--gold); box-shadow: 0 0 0 2px var(--gold-soft); }
+    .rec b { display: block; font-size: 14.5px; } .rec small { color: var(--muted); font-size: 12.5px; }
+    .rec .badge { float: left; background: var(--gold-soft); color: #6d4b16; border-radius: 999px; padding: 1px 9px; font-size: 12px; font-weight: 700; }
+    .rec .actions { margin-top: 8px; }
+    .chat-sample { padding: 8px 14px 0; font-size: 12.5px; color: var(--muted); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .chat-sample button { background: var(--gold-soft); color: #6d4b16; border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 400; }
+    .chat-form { display: flex; gap: 8px; padding: 10px 14px 4px; }
+    .chat-form input { flex: 1; font: inherit; border: 1.5px solid #d9cdb8; border-radius: 12px; padding: 10px 12px; outline: none; }
+    .chat-form input:focus { border-color: var(--green); }
+    .chat-note { font-size: 11.5px; color: var(--muted); padding: 2px 14px 10px; line-height: 1.7; }
+    .demo-strip { background: #efe3c9; border-bottom: 1px solid var(--line); font-size: 13px; color: #5a3f12; }
+    .demo-strip .wrap { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0; flex-wrap: wrap; }
+    .sim-btns { display: flex; gap: 6px; } .sim-btns button { background: #fff; color: #5a3f12; border: 1px solid #d9c9a6; padding: 3px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 400; }
+    .alerts { margin-top: 18px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; box-shadow: var(--shadow); }
+    .alerts-t { font-weight: 700; margin-bottom: 6px; }
+    .al { display: flex; justify-content: space-between; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; margin-top: 6px; font-size: 14px; line-height: 1.8; border-right: 4px solid; }
+    .al.red { background: #fbe9e7; border-color: #b3392f; } .al.orange { background: #fdf0e0; border-color: #d98a2b; }
+    .al.green { background: #e7f3ec; border-color: #1d5c4a; } .al.blue { background: #e8eff7; border-color: #1f4e79; }
+    .al .btn { white-space: nowrap; }
+    .alert-ok { background: #e7f3ec; border-radius: 12px; padding: 10px 14px; margin-bottom: 10px; font-size: 14px; }
+    .rule-note { color: var(--muted); font-size: 14px; line-height: 1.9; margin: 0 0 14px; }
+    .hall-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 18px; align-items: start; }
+    .legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 12.5px; margin-bottom: 10px; }
+    .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 4px; margin-left: 5px; vertical-align: -1px; }
+    .cal-h { font-weight: 700; margin: 12px 0 6px; }
+    .cal-g { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+    .cal-w { text-align: center; font-size: 12px; color: var(--muted); }
+    .cell { padding: 6px 2px; border-radius: 10px; border: 2px solid transparent; color: var(--ink); font-weight: 400; display: flex; flex-direction: column; align-items: center; gap: 1px; position: relative; min-height: 52px; }
+    .cell b { font-size: 14px; } .cell small { font-size: 11px; color: #4a554f; }
+    .cell.sel { border-color: var(--green-deep); } .cell.closed { background: #ece8df; color: #9a9488; cursor: default; }
+    .cell i { position: absolute; top: 1px; left: 3px; font-style: normal; font-size: 10px; }
+    .hours { display: flex; align-items: flex-end; gap: 4px; height: 120px; margin: 10px 0 4px; }
+    .hours div { flex: 1; border-radius: 5px 5px 0 0; position: relative; }
+    .hours-l { display: flex; gap: 4px; font-size: 10.5px; color: var(--muted); text-align: center; } .hours-l span { flex: 1; }
+    .lvl { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 700; color: #3b2a12; }
+    .rulebox { margin: 10px 0; padding: 10px 12px; border-radius: 12px; font-size: 13.5px; line-height: 1.9; background: var(--chip); }
+    .rulebox.req { background: #fdf0e0; border: 1px solid #ebc490; }
+    .shift { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 14px; flex-wrap: wrap; }
+    .brow { display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 8px 0; border-bottom: 1px dashed var(--line); font-size: 14px; cursor: pointer; }
+    .chip-s { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12.5px; font-weight: 700; }
+    .chip-s.red { background: #fbe9e7; color: #9a2f26; } .chip-s.orange { background: #fdf0e0; color: #8a5a10; } .chip-s.green { background: #e7f3ec; color: #1d5c4a; }
+    .feebox { margin-top: 10px; background: #fbe9e7; color: #9a2f26; border-radius: 10px; padding: 6px 10px; font-size: 13px; }
+    .dem { margin: 10px 0; font-size: 14px; } .dem .bar { height: 10px; margin-top: 4px; }
+    @media (max-width: 800px) { .hall-grid { grid-template-columns: 1fr; } }
+  
+/* ===== ارتقا: ظاهر حرفه‌ای‌تر ===== */
+:root{--r:16px;--ring:0 0 0 3px rgba(168,116,50,.35)}
+[data-theme="dark"]{--ink:#e9efe9;--muted:#9fb0a7;--paper:#0f1a16;--card:#16251f;--line:#27382f;--green:#3fa183;--green-deep:#0a1511;--gold:#d3a15a;--gold-soft:#2a2418;--chip:#1c2e27;--shadow:0 14px 40px rgba(0,0,0,.35)}
+[data-theme="dark"] input,[data-theme="dark"] select,[data-theme="dark"] textarea,[data-theme="dark"] .field{background:#101c17!important;color:var(--ink)!important;border-color:var(--line)!important}
+[data-theme="dark"] table,[data-theme="dark"] .panel{background:var(--card)}
+.topbar{position:sticky;top:0;z-index:30;backdrop-filter:saturate(1.4) blur(10px)}
+:focus-visible{outline:none;box-shadow:var(--ring)}
+.card{transition:transform .18s,box-shadow .18s;position:relative}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(18,56,46,.16)}
+button{transition:background .15s,transform .1s}
+button:active{transform:scale(.97)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--shadow);border-top:3px solid var(--gold)}
+.kpi b{display:block;font-size:26px;color:var(--green);line-height:1.3}
+.kpi span{font-size:13px;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.filters select{font:inherit;font-size:14px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.fchip{font:inherit;font-size:13.5px;padding:7px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.fchip.on{background:var(--green);border-color:var(--green);color:#fff}
+.fav{position:absolute;top:10px;left:10px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:17px;line-height:1;color:var(--muted)}
+.fav.on{color:#d64550;border-color:#d64550}
+.icon-btn{background:rgba(247,243,234,.12);border:1px solid rgba(247,243,234,.25);color:#f7f3ea;border-radius:12px;padding:8px 12px;cursor:pointer;font:inherit}
+@media print{.topbar,.demo-strip,.chat,.ask-btn,.filters{display:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ===== اشتراک و تعرفه قرائت‌خانه ===== */
+.sub-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:16px;margin-bottom:16px}
+@media(max-width:820px){.sub-grid{grid-template-columns:1fr}}
+.sub-big{font-size:38px;font-weight:700;color:var(--green);line-height:1.2}
+.sub-bar{height:12px;border-radius:99px;background:var(--chip);overflow:hidden;margin:12px 0 8px;border:1px solid var(--line)}
+.sub-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--green),var(--gold));border-radius:99px}
+.sub-bar.warn i{background:#d9822b}.sub-bar.bad i{background:#c0392b}
+.subchip{font-size:12.5px;padding:6px 12px;border-radius:999px;background:rgba(247,243,234,.14);color:#f4e6cf;border:1px solid rgba(247,243,234,.25);white-space:nowrap}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 12px}
+.plan{border:1.5px solid var(--line);border-radius:14px;padding:10px;cursor:pointer;background:var(--card);text-align:center;font:inherit;color:var(--ink)}
+.plan b{display:block;font-size:15px}.plan small{color:var(--muted);font-size:12px;line-height:1.7;display:block}
+.plan.on{border-color:var(--green);background:var(--chip);box-shadow:var(--ring)}
+.calc-total{background:var(--gold-soft);border:1px solid var(--line);border-radius:14px;padding:12px 14px;line-height:2;margin:10px 0}
+.calc-total b{font-size:20px;color:var(--green)}
+.calc-warn{color:#c0392b;font-size:13.5px;margin-bottom:8px}
+
+/* ===== کتاب‌های امانت‌شده ===== */
+.card.lent .mark{filter:grayscale(.7) brightness(.9)}
+.lent-badge{position:absolute;top:10px;left:54px;background:#fdecd2;color:#8a4b0f;border:1px solid #e9c48f;border-radius:999px;padding:4px 12px;font-size:12.5px;font-weight:700}
+[data-theme="dark"] .lent-badge{background:#3a2c14;color:#f0c887;border-color:#5a4520}
+.back-eta{background:var(--gold-soft);border:1px dashed var(--gold);border-radius:12px;padding:9px 12px;font-size:13.5px;line-height:1.8;margin:8px 0}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+
+.plan[disabled]{opacity:.5;cursor:not-allowed}
+.busy-note{background:var(--gold-soft);border:1px solid var(--gold);border-radius:12px;padding:9px 12px;font-size:13.5px;line-height:1.9;margin:0 0 10px;color:var(--ink)}
+.fine-box{margin-top:12px;background:#fde6e3;border:1px solid #e6a8a1;color:#7d1f17;border-radius:12px;padding:10px 12px;line-height:1.9}
+[data-theme="dark"] .fine-box{background:#3b1c19;color:#f3b9b2;border-color:#6e302a}
+
+/* ===== مرتب‌سازی هدر: ردیف اول برند و ابزارها، ردیف دوم منو ===== */
+.topbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:10px 0 0}
+.topbar .logo{order:1;margin-inline-end:auto}
+.topbar .ask-btn{order:2;white-space:nowrap}
+.topbar .subchip{order:3}
+.topbar .icon-btn{order:4;padding:7px 11px;line-height:1}
+.topbar .who{order:5;white-space:nowrap}
+.topbar .nav{order:6;flex:0 0 100%;flex-wrap:nowrap;overflow-x:auto;gap:4px;margin-top:6px;padding:6px 0 8px;border-top:1px solid rgba(247,243,234,.14);scrollbar-width:none}
+.topbar .nav::-webkit-scrollbar{display:none}
+.topbar .nav button{white-space:nowrap;flex:0 0 auto}
+@media(max-width:640px){
+  .topbar .logo{font-size:16px}
+  #who-name{display:none}
+  .topbar .ask-btn{padding:7px 11px;font-size:13px;animation:none}
+  .topbar .subchip{font-size:12px;padding:5px 10px}
+}
+
+/* ===== جست‌وجوی هدر ===== */
+.hsearch{order:2;flex:0 1 300px;display:flex;align-items:center;background:rgba(247,243,234,.1);border:1px solid rgba(247,243,234,.25);border-radius:12px}
+.hsearch:focus-within{background:rgba(247,243,234,.18);box-shadow:var(--ring)}
+.hsearch input{flex:1;min-width:0;background:transparent;border:0;color:#fff;font:inherit;font-size:14px;padding:8px 12px;outline:none}
+.hsearch input::placeholder{color:#b9cdc4}
+.hsearch button{background:transparent;border:0;color:#fff;padding:6px 12px;cursor:pointer;font-size:15px}
+@media(max-width:640px){.hsearch{order:6;flex:1 1 100%}.topbar .nav{order:7}}
+/* ===== ویترین صفحه اصلی ===== */
+#v-home .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:end;margin-top:18px;padding:36px 36px 0;border-radius:24px;border-bottom:5px solid var(--gold);overflow:hidden;color:#f7f3ea;background:radial-gradient(500px 260px at 0% 0%,rgba(168,116,50,.28),transparent 70%),linear-gradient(135deg,var(--green-deep),color-mix(in srgb,var(--green) 65%,var(--green-deep)))}
+#v-home .hero h1{text-wrap:balance;margin:0 0 12px;font-size:36px;line-height:1.55}
+#v-home .hero p{color:#d7e4de;max-width:46ch;font-size:15.5px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 34px}
+.hero .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.shelf{display:flex;align-items:flex-end;justify-content:center;gap:5px;height:200px;border-bottom:7px solid #a87432;padding:0 12px}
+.spine{width:28px;border:0;border-radius:4px 4px 0 0;color:#fff;font:inherit;font-size:11px;writing-mode:vertical-rl;padding:10px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer;box-shadow:inset -3px 0 0 rgba(255,255,255,.18);transition:transform .2s}
+.spine:hover,.spine:focus-visible{transform:translateY(-12px)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.tile{font:inherit;text-align:right;cursor:pointer;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);display:block}
+.tile:hover{border-color:var(--gold)}
+.tile i{font-style:normal;font-size:24px;display:block;margin-bottom:6px}
+.tile b{display:block;font-size:16px;margin-bottom:4px}
+.tile span{color:var(--muted);font-size:13.5px;line-height:1.8}
+#alerts{margin-top:18px}.search-panel{border-top:3px solid var(--gold);scroll-margin-top:150px}
+@media(max-width:820px){#v-home .hero{grid-template-columns:1fr;padding:26px 22px 0}#v-home .hero h1{font-size:28px}.shelf{height:130px}.spine{width:24px}.spine:nth-child(n+10){display:none}.tiles{grid-template-columns:1fr}}
+
+/* ===== سکوت‌سنج و دکمه استراحت ===== */
+.zones{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:10px}
+.zone{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card)}
+.zone.best{border-color:var(--green);box-shadow:var(--ring)}
+.zone b{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.zone small{color:var(--muted);display:block;line-height:1.8}
+.meter{height:10px;border-radius:99px;background:linear-gradient(90deg,#4aa57f,#e3b341 55%,#d9534f);position:relative;margin:10px 0 6px}
+.meter i{position:absolute;top:-4px;width:6px;height:18px;border-radius:3px;background:var(--ink);transform:translateX(50%);border:2px solid var(--card)}
+.lvl{font-size:12.5px;padding:2px 10px;border-radius:99px;background:var(--chip);white-space:nowrap}
+.lvl.q{background:#dcf1e6;color:#1d5c3a}.lvl.m{background:#fbf0cf;color:#7a5a10}.lvl.l{background:#f8d9d6;color:#8a2a22}
+[data-theme="dark"] .lvl.q{background:#1c3a2c;color:#9fe0bd}[data-theme="dark"] .lvl.m{background:#3a3016;color:#f0d78a}[data-theme="dark"] .lvl.l{background:#3d1f1c;color:#f3b9b2}
+.rep{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.rec{background:var(--gold-soft);border:1px dashed var(--gold);border-radius:12px;padding:10px 12px;line-height:1.9;margin:10px 0;font-size:14px}
+.brk{display:grid;gap:10px;margin-top:8px}
+.brk-clock{font-size:34px;font-weight:700;color:var(--green);font-variant-numeric:tabular-nums}
+.brk-bar{height:10px;border-radius:99px;background:var(--chip);overflow:hidden;border:1px solid var(--line)}
+.brk-bar i{display:block;height:100%;background:var(--gold)}
+.pill-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+</style>
+</head>
+<body>
+
+  <!-- ===================== صفحه ورود ===================== -->
+  <div id="login-view">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="kicker">نمونه اولیه پایان‌ترم</span>
+        <h1>سامانه هوشمند مدیریت کتابخانه مرکزی</h1>
+        <p>سه راهکار در یک سامانه: جست‌وجوی معنایی کتاب، پیش‌بینی شلوغی سالن مطالعه با رزرو از ۳۰ روز قبل، و مدیریت هوشمند امانت با یادآوری و جریمه خودکار.</p>
+        <div class="meta">
+          اعضای گروه: مطهره طامهری، فاطمه سادات مکی، رومینا فتاحی<br />
+          درس مهارت نرم | استاد مهران لسان
+        </div>
+      </div>
+      <form class="login-form" id="login-form" autocomplete="off">
+        <h2>ورود به سامانه</h2>
+        <label for="u">نام کاربری</label>
+        <input class="field" id="u" type="text" placeholder="user یا admin" style="direction:ltr;text-align:right" />
+        <label for="p">رمز عبور</label>
+        <input class="field" id="p" type="password" placeholder="••••" style="direction:ltr;text-align:right" />
+        <div class="err" id="login-err"></div>
+        <button class="btn" type="submit">ورود</button>
+        <div class="demo">
+          حساب‌های نمونه برای ارائه:<br />
+          کاربر: <code>user</code> / <code>123</code> &nbsp;|&nbsp; ادمین: <code>admin</code> / <code>123</code>
+          <div class="quick">
+            <button type="button" class="btn sm ghost" data-fill="user">پر کردن حساب کاربر</button>
+            <button type="button" class="btn sm ghost" data-fill="admin">پر کردن حساب ادمین</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== برنامه اصلی ===================== -->
+  <div id="app" hidden>
+    <div class="topbar">
+      <div class="wrap">
+        <div class="logo"><i>📚</i> کتابخانه مرکزی</div>
+        <nav class="nav" id="nav"></nav>
+        <button type="button" class="ask-btn" id="ask-open">🤖 دستیار هوشمند</button>
+        <div class="who">
+          <span id="who-name"></span><span class="role" id="who-role"></span>
+          <button type="button" id="logout">خروج</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="demo-strip"><div class="wrap">
+      <span>🕒 ابزار نمایش (مخصوص ارائه) — تاریخ امروز: <b id="sim-date"></b></span>
+      <span class="sim-btns"><button type="button" data-sim="1">+۱ روز</button><button type="button" data-sim="7">+۷ روز</button><button type="button" data-sim="30">+۳۰ روز</button><button type="button" data-sim="0">بازنشانی</button></span>
+    </div></div>
+    <main>
+      <div class="wrap">
+
+        <!-- صفحه اصلی -->
+        <section id="v-home">
+          <div id="alerts"></div>
+          <div class="hero">
+            <h1>همه کتاب‌های کتابخانه</h1>
+            <p>موضوع را با زبان خودتان بنویسید؛ لازم نیست عنوان دقیق کتاب را بدانید. نتیجه‌ها بر اساس درصد تطابق مرتب می‌شوند.</p>
+          </div>
+
+          <section class="search-panel">
+            <label for="q">چه کتابی لازم دارید؟</label>
+            <div class="row">
+              <input id="q" type="search" placeholder="مثلاً: کد نویسی برای سن کم، یا یک منبع ساده برای شروع یادگیری ماشین" autocomplete="off" />
+              <button id="go" type="button">جست‌وجو</button>
+              <button id="all" class="ghost" type="button">همه کتاب‌ها</button>
+            </div>
+            <div class="hints">
+              <span>جست‌وجوهای آماده:</span>
+              <button class="hint" type="button" data-q="کد نویسی سن کم">کد نویسی سن کم</button>
+              <button class="hint" type="button" data-q="پایتون کودکان">پایتون کودکان</button>
+              <button class="hint" type="button" data-q="یک منبع ساده برای شروع یادگیری ماشین می‌خواهم">شروع یادگیری ماشین</button>
+              <button class="hint" type="button" data-q="آمار برای پروژه داده">آمار برای پروژه داده</button>
+              <button class="hint" type="button" data-q="امنیت شبکه برای دانشجو">امنیت شبکه</button>
+              <button class="hint" type="button" data-q="قصه علمی برای بچه ها">قصه علمی برای بچه‌ها</button>
+            </div>
+          </section>
+
+          <div class="toolbar">
+            <div id="summary"></div>
+            <div id="count"></div>
+          </div>
+          <div id="results" class="grid"></div>
+        </section>
+
+        <!-- ظرفیت و رزرو سالن -->
+        <section id="v-hall" hidden>
+          <h2 class="page-title">پیش‌بینی شلوغی و رزرو سالن مطالعه</h2>
+          <p class="rule-note">مدل پیش‌بینی با توجه به روز هفته، تقویم امتحانات و الگوی مراجعه‌های گذشته، شلوغی ۶۰ روز آینده را برآورد می‌کند. در روزهای <b>شلوغ</b> ورود فقط با رزرو است و رزرو <b>۳۰ روز قبل</b> از آن روز باز می‌شود.</p>
+          <div class="hall-grid">
+            <div>
+              <div class="panel"><h3>تقویم پیش‌بینی ۶۰ روز آینده</h3>
+                <div class="legend" id="legend"></div><div id="cal"></div></div>
+            </div>
+            <div>
+              <div class="panel" id="day-detail"></div>
+              <div class="panel"><h3>روزهای شلوغ پیش‌رو</h3><div id="busy-list"></div></div>
+              <div class="panel" id="my-res-panel"><h3>رزروهای من</h3><div id="my-res"></div></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- امانت‌های من -->
+        <section id="v-loans" hidden>
+          <h2 class="page-title">امانت‌های من</h2>
+          <div id="loan-alerts"></div>
+          <p class="rule-note">قوانین: مدت امانت ۱۴ روز · یک بار تمدید ۷ روزه (به شرطی که کسی در صف نباشد) · یادآوری ۳ روز مانده به سررسید · جریمه دیرکرد روزانه طبق آیین‌نامه.</p>
+          <div id="loans-list" class="grid"></div>
+        </section>
+
+        <!-- پنل مدیریت -->
+        <section id="v-admin" hidden>
+          <h2 class="page-title">پنل مدیریت کتابخانه</h2>
+          <div class="stats" id="stats"></div>
+
+          <div class="panel">
+            <h3>قوانین و تنظیمات سامانه</h3>
+            <div class="form-grid">
+              <div><label for="set-seats">ظرفیت سالن مطالعه (صندلی)</label><input class="field" id="set-seats" type="number" min="20" /></div>
+              <div><label for="set-th">آستانه شلوغی و رزرو الزامی (٪)</label><input class="field" id="set-th" type="number" min="50" max="95" /></div>
+              <div><label for="set-fee">جریمه روزانه دیرکرد (تومان)</label><input class="field" id="set-fee" type="number" min="0" step="500" /></div>
+              <div style="align-self:end"><button type="button" class="btn gold" id="set-save" style="margin-bottom:14px">ذخیره تنظیمات</button></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>امانت‌ها و دیرکردها</h3>
+            <p class="rule-note" style="margin-top:0">سامانه به‌صورت خودکار ۳ روز مانده به سررسید و روز سررسید یادآوری می‌فرستد و برای هر روز دیرکرد جریمه محاسبه می‌کند.</p>
+            <div class="tbl-wrap"><table>
+              <thead><tr><th>عضو</th><th>کتاب</th><th>سررسید</th><th>وضعیت</th><th>جریمه</th><th>اقدام</th></tr></thead>
+              <tbody id="od-rows"></tbody></table></div>
+          </div>
+
+          <div class="panel">
+            <h3>تحلیل تقاضای کتاب‌ها</h3>
+            <div id="demand"></div>
+          </div>
+
+          <div class="panel">
+            <h3>رزروهای سالن مطالعه</h3>
+            <p class="rule-note" style="margin-top:0">برای دیدن ظرفیت هر روز و میزان رزروها، به صفحه «ظرفیت و رزرو سالن» بروید.</p>
+            <button type="button" class="btn sm" data-go="hall">رفتن به ظرفیت سالن</button>
+          </div>
+
+          <div class="panel" id="form-panel">
+            <h3 id="form-title">افزودن کتاب جدید</h3>
+            <div class="admin-grid">
+              <form id="add-form" class="form-grid" autocomplete="off" novalidate>
+                <div class="full"><label for="a-title">عنوان کتاب *</label><input class="field" id="a-title" /></div>
+                <div><label for="a-author">نویسنده *</label><input class="field" id="a-author" /></div>
+                <div><label for="a-cat">دسته‌بندی *</label><input class="field" id="a-cat" list="cat-list" placeholder="مثلاً هوش مصنوعی" /><datalist id="cat-list"></datalist></div>
+                <div><label for="a-level">سطح</label>
+                  <select class="field" id="a-level"><option>مقدماتی</option><option>متوسط</option><option>پیشرفته</option><option>عمومی</option><option>کودک</option></select></div>
+                <div><label for="a-year">سال انتشار</label><input class="field" id="a-year" /></div>
+                <div><label for="a-shelf">قفسه</label><input class="field" id="a-shelf" placeholder="مثلاً علوم کامپیوتر / ن-۱" /></div>
+                <div><label for="a-status">وضعیت</label>
+                  <select class="field" id="a-status"><option>موجود</option><option>امانت</option></select></div>
+                <div class="full"><label>رنگ جلد</label><div class="swatches" id="swatches"></div></div>
+                <div class="full"><label for="a-desc">توضیح کوتاه *</label><textarea class="field" id="a-desc" rows="2"></textarea></div>
+                <div class="full">
+                  <label for="k-input">کلیدواژه‌ها (Enter یا ویرگول برای افزودن)</label>
+                  <div class="chipbox" id="chipbox"><span id="chips"></span><input id="k-input" placeholder="مثلاً: پایتون، مبتدی" /></div>
+                  <div class="actions"><button type="button" class="btn sm ghost" id="suggest">پیشنهاد خودکار کلیدواژه</button>
+                  <button type="button" class="btn sm ghost" id="clear-keys">پاک کردن همه</button></div>
+                </div>
+                <div class="full"><div class="err" id="form-err"></div>
+                  <div class="actions"><button class="btn gold" type="submit" id="submit-btn">افزودن به فهرست</button>
+                  <button class="btn ghost" type="button" id="cancel-edit" hidden>انصراف از ویرایش</button></div></div>
+              </form>
+              <div>
+                <div class="prev-label">پیش‌نمایش کارت در سامانه</div>
+                <div id="preview"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>مدیریت کتاب‌ها</h3>
+            <div class="tbl-wrap"><table>
+              <thead><tr><th>عنوان</th><th>نویسنده</th><th>دسته</th><th>کلیدواژه</th><th>وضعیت</th><th>عملیات</th></tr></thead>
+              <tbody id="admin-rows"></tbody>
+            </table></div>
+          </div>
+
+          <div class="panel">
+            <h3>آخرین جست‌وجوهای کاربران</h3>
+            <ul class="log" id="search-log"></ul>
+          </div>
+        </section>
+
+        <footer>فهرست این سامانه داده نمونه برای ارائه است و موجودی واقعی کتابخانه مرکزی نیست. در محصول نهایی، جست‌وجوی کلیدواژه‌ای با NLP و بردارسازی متن جایگزین می‌شود.</footer>
+      </div>
+    </main>
+  </div>
+
+  <div id="chat" class="chat" hidden>
+    <div class="chat-head"><div><b>دستیار هوشمند کتابخانه</b><small>نمونه نمایشی</small></div><button type="button" id="chat-close" aria-label="بستن">×</button></div>
+    <div class="chat-body" id="chat-body"></div>
+    <div class="chat-sample"><span>نمونه سؤال:</span>
+      <button type="button" id="chat-sample">کتاب مخصوص برنامه نویسی کودکان رو بگو</button></div>
+    <form class="chat-form" id="chat-form" autocomplete="off">
+      <input id="chat-input" placeholder="سؤالتان را بنویسید…" /><button class="btn" type="submit">ارسال</button>
+    </form>
+    <div class="chat-note">این دستیار در نمونه اولیه با کلیدواژه کار می‌کند؛ در سامانه اصلی با NLP و جست‌وجوی معنایی.</div>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <script>
+const BOOKS = [
+      {
+        title: "پایتون کودکان",
+        author: "سارا نادری",
+        year: "۱۴۰۲",
+        shelf: "کودک و نوجوان / پ-۱۲",
+        status: "موجود",
+        category: "برنامه‌نویسی",
+        level: "مقدماتی",
+        color: "#1d5c4a",
+        description: "آموزش برنامه‌نویسی پایتون با بازی و مثال کوتاه، برای کودک و نوجوان تازه‌کار.",
+        keywords: ["پایتون کودکان","پایتون برای کودکان","پایتون","python","برنامه نویسی","برنامه‌نویسی","کدنویسی","کد نویسی","کد","نوشتن کد","زبان برنامه نویسی","کودکان","کودک","بچه","بچه ها","بچه‌ها","سن کم","کم سن","سن پایین","سنین پایین","خردسال","نوجوان","دبستان","دبستانی","کودکستان","مبتدی","شروع","آموزش","ساده","اولین قدم","والدین","سرگرمی","بازی","الگوریتم ساده","اسکریپت","kids","coding","programming","آموزش پایتون به بچه ها","یادگیری برنامه نویسی برای کودکان","برنامه نویسی کودک","کد نویسی کودکان","کدنویسی برای بچه ها","برنامه نویسی برای بچه","بازی و برنامه نویسی","کودک ۱۰ ساله","کودک 10 ساله","۸ تا ۱۲ سال","ابتدایی","دانش آموز","مدرسه","معلم","فرزندم","پسرم","دخترم","آموزش مقدماتی پایتون","تمرین کوتاه","سرگرم کننده","اولین زبان برنامه نویسی","شروع برنامه نویسی","یادگیری پایتون","شروع پایتون","python for kids","beginner","children","learn python"]
+      },
+      {
+        title: "اسکرچ؛ اولین بازی کدنویسی",
+        author: "نگار حسینی",
+        year: "۱۴۰۱",
+        shelf: "کودک و نوجوان / ا-۴",
+        status: "موجود",
+        category: "برنامه‌نویسی",
+        level: "مقدماتی",
+        color: "#246b58",
+        description: "ساخت بازی با بلوک‌های اسکرچ، مناسب کسی که هنوز تایپ کد بلد نیست.",
+        keywords: ["اسکرچ","scratch","بازی","کدنویسی تصویری","بلوک","برنامه نویسی","برنامه‌نویسی","کدنویسی","کد نویسی","کد","کودکان","کودک","بچه","سن کم","کم سن","خردسال","نوجوان","دبستان","مبتدی","شروع","ساده","آموزش","اولین قدم","سرگرمی","الگوریتم","kids","coding","scratch برای کودکان","اسکرچ کودکان","برنامه نویسی بلوکی","کد نویسی بلوکی","بدون تایپ کد","بدون کد نویسی","کشیدن و رها کردن","drag and drop","ساخت بازی","بازی سازی","ساخت انیمیشن","انیمیشن","داستان تعاملی","دانش آموز","ابتدایی","مدرسه","اولین برنامه","برنامه نویسی بصری","visual programming","block","game","beginner","children","کد بلد نیستم","مبتدی مطلق"]
+      },
+      {
+        title: "الگوریتم و فلوچارت برای نوجوانان",
+        author: "کیان مرادی",
+        year: "۱۴۰۰",
+        shelf: "کودک و نوجوان / الف-۹",
+        status: "موجود",
+        category: "برنامه‌نویسی",
+        level: "مقدماتی",
+        color: "#2f6f52",
+        description: "فکر کردن قدم‌به‌قدم قبل از نوشتن کد، با مسئله‌های کوتاه نوجوانانه.",
+        keywords: ["الگوریتم","فلوچارت","منطق","حل مسئله","برنامه نویسی","کدنویسی","کد نویسی","نوجوان","سن کم","کم سن","مبتدی","شروع","ساده","آموزش","گام به گام","ساختار","kids","فلوچارت","نمودار گردشی","نمودار جریان","تفکر الگوریتمی","تفکر منطقی","تفکر محاسباتی","مسئله ریاضی","شبه کد","pseudocode","algorithm","flowchart","logic","دبیرستان","دبیرستانی","المپیاد","المپیاد کامپیوتر","نوجوانان","قبل از کد نویسی","قبل از برنامه نویسی","مرحله به مرحله","قدم به قدم","تمرین منطق","حلقه","شرط","متغیر"]
+      },
+      {
+        title: "یادگیری ماشین به زبان ساده",
+        author: "هدی کرمی",
+        year: "۱۴۰۳",
+        shelf: "علوم کامپیوتر / ی-۱۸",
+        status: "موجود",
+        category: "هوش مصنوعی",
+        level: "مقدماتی",
+        color: "#8a5a24",
+        description: "اولین منبع برای دانشجویی که موضوع یادگیری ماشین را می‌داند ولی عنوان کتاب را نه.",
+        keywords: ["یادگیری ماشین","یادگیری ماشینی","ماشین لرنینگ","machine learning","شروع یادگیری","هوش مصنوعی","هوش","مصنوعی","ساده","شروع","مقدماتی","مبتدی","اولین منبع","دانشجو","مدل","داده","دیتا","الگوریتم","آموزش","مفهوم","پایتون","python","بدون ریاضی سنگین","طبقه بندی","پیش بینی","علم داده","machine learning","ml","شروع یادگیری ماشین","آموزش یادگیری ماشین","مقدمه یادگیری ماشین","یادگیری ماشین برای مبتدی","یادگیری با نظارت","بدون نظارت","supervised","unsupervised","رگرسیون","دسته بندی","خوشه بندی","درخت تصمیم","scikit learn","sklearn","هوش مصنوعی مقدماتی","مدل سازی","آموزش مدل","داده های آموزشی","تشخیص الگو","یادگیری از داده","ماشین","درس یادگیری ماشین","پروژه یادگیری ماشین","بدون فرمول سنگین","بدون ریاضی","کم ریاضی","اولین کتاب","دانشجوی کامپیوتر"]
+      },
+      {
+        title: "درآمدی بر هوش مصنوعی",
+        author: "رضا قاسمی",
+        year: "۱۳۹۹",
+        shelf: "علوم کامپیوتر / ه-۳",
+        status: "موجود",
+        category: "هوش مصنوعی",
+        level: "مقدماتی",
+        color: "#9a6830",
+        description: "نقشه کلی هوش مصنوعی برای شروع درس، از عامل هوشمند تا جست‌وجو و یادگیری.",
+        keywords: ["هوش مصنوعی","هوش","مصنوعی","artificial intelligence","ai","مقدمه","درآمد","ساده","شروع","شروع یادگیری","مقدماتی","مبتدی","دانشجو","مفهوم","عامل هوشمند","جستجو","یادگیری","الگوریتم","درس","ai","artificial intelligence","مقدمه هوش مصنوعی","آشنایی با هوش مصنوعی","هوش مصنوعی چیست","درس هوش مصنوعی","کتاب درسی هوش مصنوعی","عامل","agent","جست وجو در فضای حالت","جستجوی آگاهانه","a star","استدلال","منطق","نمایش دانش","دانش","یادگیری ماشین","برنامه ریزی","نقشه کلی","کلیات هوش مصنوعی","شروع هوش مصنوعی","مبانی هوش مصنوعی","مبانی","اصول","تاریخچه هوش مصنوعی","کارشناسی","دانشگاه","مرجع درسی"]
+      },
+      {
+        title: "شبکه‌های عصبی و یادگیری عمیق",
+        author: "الهام یوسفی",
+        year: "۱۴۰۲",
+        shelf: "علوم کامپیوتر / ش-۲۱",
+        status: "امانت",
+        category: "هوش مصنوعی",
+        level: "پیشرفته",
+        color: "#6d4b16",
+        description: "معماری شبکه عصبی، پس‌انتشار و کار با مدل‌های عمیق برای خواننده آشنا با ریاضی.",
+        keywords: ["شبکه عصبی","شبکه های عصبی","یادگیری عمیق","دیپ لرنینگ","deep learning","هوش مصنوعی","پایتورچ","pytorch","تنسور","پیشرفته","تخصصی","دانشجو","مدل","داده","پایتون","بینایی ماشین","پردازش","neural network","شبکه عصبی مصنوعی","deep","cnn","rnn","ترنسفورمر","transformer","پس انتشار","backpropagation","گرادیان","gradient descent","کاهش گرادیان","تنسورفلو","tensorflow","keras","کراس","لایه","نورون","تابع فعال سازی","بهینه سازی","بینایی کامپیوتر","پردازش تصویر","تشخیص تصویر","ریاضی","جبر خطی","مشتق","ارشد","کارشناسی ارشد","سطح بالا","حرفه ای","gpu","هوش مصنوعی پیشرفته"]
+      },
+      {
+        title: "پردازش زبان طبیعی",
+        author: "مریم سلیمی",
+        year: "۱۴۰۱",
+        shelf: "علوم کامپیوتر / پ-۷",
+        status: "موجود",
+        category: "هوش مصنوعی",
+        level: "متوسط",
+        color: "#7d6236",
+        description: "تحلیل متن، نمایش کلمات و ساخت جست‌وجوی نزدیک به معنای جمله.",
+        keywords: ["پردازش زبان طبیعی","زبان طبیعی","nlp","متن","جستجوی معنایی","تعبیه","embedding","هوش مصنوعی","دانشجو","مدل زبانی","کلمه","معنا","پیشرفته","متوسط","پایتون","natural language processing","پردازش زبان","پردازش متن","تحلیل متن","متن کاوی","text mining","توکن","tokenization","word2vec","bert","gpt","مدل زبانی بزرگ","llm","جست وجوی معنایی","semantic search","شباهت معنایی","شباهت متن","بردار کلمات","بردارسازی","vector","embeddings","تحلیل احساسات","sentiment","چت بات","ترجمه ماشینی","زبان فارسی","فارسی","جمله","متن فارسی","استخراج اطلاعات","طبقه بندی متن","موتور جست وجو","نزدیک به معنا","درک زبان","nltk","hazm","هضم","spacy"]
+      },
+      {
+        title: "آمار و احتمال برای علم داده",
+        author: "نوید اکبری",
+        year: "۱۴۰۰",
+        shelf: "ریاضی / آ-۱۱",
+        status: "موجود",
+        category: "داده",
+        level: "متوسط",
+        color: "#1f4e79",
+        description: "میانگین، واریانس، احتمال و رگرسیون با نگاه پروژه‌های داده دانشجویی.",
+        keywords: ["آمار","احتمال","علم داده","داده","دیتا","data","پروژه","دانشجو","میانگین","واریانس","رگرسیون","نمونه","توزیع","ریاضی","تحلیل","نمودار","ساده","شروع","آموزش آمار","یادگیری آمار","statistics","probability","آمار برای علم داده","آمار برای داده","آمار مقدماتی","آمار کاربردی","احتمال شرطی","توزیع نرمال","فرضیه","آزمون فرض","فاصله اطمینان","همبستگی","رگرسیون خطی","میانه","انحراف معیار","نمونه گیری","جامعه آماری","تحلیل داده","تحلیل داده ها","هیستوگرام","داده کاوی","data science","پروژه داده","پروژه علم داده","تحلیل آماری","spss","درس آمار","درس احتمال","ریاضیات","تخمین","بیز","bayes"]
+      },
+      {
+        title: "پاکسازی داده با پایتون",
+        author: "بهاره نعمتی",
+        year: "۱۴۰۳",
+        shelf: "علوم کامپیوتر / پ-۱۵",
+        status: "موجود",
+        category: "داده",
+        level: "متوسط",
+        color: "#245a86",
+        description: "مرتب کردن فایل اکسل و داده ناقص با pandas برای پروژه کلاسی.",
+        keywords: ["پاکسازی داده","داده","دیتا","اکسل","pandas","پانداس","پایتون","python","پروژه","دانشجو","علم داده","جدول","داده گمشده","تحلیل","کدنویسی","کد نویسی","برنامه نویسی","data cleaning","data cleansing","تمیز کردن داده","مرتب کردن داده","آماده سازی داده","پیش پردازش داده","پیش پردازش","preprocessing","داده ناقص","داده های ناقص","مقدار گمشده","missing values","داده تکراری","داده پرت","outlier","داده نامرتب","فایل اکسل","csv","فایل csv","numpy","نامپای","دیتافریم","dataframe","تحلیل داده","پروژه کلاسی","پروژه دانشجویی","jupyter","جوپیتر","نوت بوک","کار با داده","فرمت داده","تبدیل داده","جدول داده"]
+      },
+      {
+        title: "پایگاه داده برای دانشجویان",
+        author: "حامد رستمی",
+        year: "۱۳۹۸",
+        shelf: "علوم کامپیوتر / پ-۲",
+        status: "موجود",
+        category: "داده",
+        level: "مقدماتی",
+        color: "#1d4f6e",
+        description: "جدول، کلید و پرس‌وجوی SQL از صفر تا یک پایگاه کوچک کتابخانه.",
+        keywords: ["پایگاه داده","دیتابیس","database","sql","جدول","پرس و جو","کوئری","دانشجو","داده","رابطه","طراحی","مبتدی","شروع","ساده","درس","ذخیره","آموزش sql","یادگیری sql","آموزش پایگاه داده","آموزش دیتابیس","یادگیری پایگاه داده","پایگاه داده ها","پایگاه داده رابطه ای","database","sql","اس کیو ال","mysql","sqlite","postgres","پرس و جو","query","select","join","جدول ها","کلید اصلی","کلید خارجی","نرمال سازی","normalization","نمودار er","طراحی پایگاه داده","ذخیره اطلاعات","ذخیره داده","مدیریت داده","dbms","درس پایگاه داده","بانک اطلاعاتی","بانک اطلاعات","مدل رابطه ای","پروژه کتابخانه"]
+      },
+      {
+        title: "ساختمان داده‌ها و الگوریتم‌ها",
+        author: "مجید فلاح",
+        year: "۱۳۹۷",
+        shelf: "علوم کامپیوتر / س-۶",
+        status: "امانت",
+        category: "برنامه‌نویسی",
+        level: "متوسط",
+        color: "#3d6b4f",
+        description: "آرایه، لیست، درخت و مرتب‌سازی برای درس ساختمان داده.",
+        keywords: ["ساختمان داده","ساختمان داده‌ها","الگوریتم","مرتب سازی","درخت","لیست","آرایه","درس","دانشجو","برنامه نویسی","برنامه‌نویسی","کدنویسی","پیچیدگی","دانشگاه","ساختار","data structures","algorithms","ساختمان داده ها","ساختمان داده و الگوریتم","درس ساختمان داده","پشته","صف","stack","queue","لیست پیوندی","linked list","گراف","graph","درخت دودویی","heap","هیپ","جدول هش","hash","مرتب سازی","binary search","پیچیدگی زمانی","big o","تحلیل الگوریتم","بازگشتی","برنامه نویسی پویا","مصاحبه فنی","مصاحبه کاری","کنکور ارشد","آرایه ها","c++","جاوا","ساختار داده"]
+      },
+      {
+        title: "طراحی وب از ایده تا صفحه",
+        author: "آیدا محمدی",
+        year: "۱۴۰۲",
+        shelf: "علوم کامپیوتر / ط-۸",
+        status: "موجود",
+        category: "برنامه‌نویسی",
+        level: "مقدماتی",
+        color: "#2a6a62",
+        description: "ساخت یک صفحه ساده با HTML، CSS و جاوااسکریپت برای شروع فرانت‌اند.",
+        keywords: ["طراحی وب","وب","سایت","صفحه","فرانت","frontend","html","css","جاوااسکریپت","javascript","برنامه نویسی","کدنویسی","کد نویسی","مبتدی","شروع","ساده","دانشجو","رابط کاربری","آموزش طراحی وب","آموزش html","آموزش css","یادگیری وب","web design","web development","توسعه وب","برنامه نویسی وب","ساخت سایت","ساخت وب سایت","ساخت صفحه وب","فرانت اند","front end","html و css","css","اچ تی ام ال","سی اس اس","js","javascript","جاوا اسکریپت","ریسپانسیو","واکنش گرا","ui","ux","تجربه کاربری","فلکس","گرید","dom","bootstrap","react","صفحه شخصی","پورتفولیو","اولین سایت","مرورگر","طراحی سایت"]
+      },
+      {
+        title: "امنیت شبکه برای شروع",
+        author: "پویا شاهی",
+        year: "۱۴۰۱",
+        shelf: "علوم کامپیوتر / الف-۱۹",
+        status: "موجود",
+        category: "شبکه",
+        level: "مقدماتی",
+        color: "#7a3e3e",
+        description: "تهدیدهای رایج، رمز عبور و اصول دفاع در شبکه دانشگاهی.",
+        keywords: ["امنیت شبکه","امنیت","شبکه","سایبر","هک اخلاقی","رمز","گذرواژه","دانشجو","مبتدی","شروع","ساده","حمله","دفاع","اینترنت","firewall","دیواره آتش","network security","cyber security","cybersecurity","امنیت سایبری","امنیت اطلاعات","امنیت رایانه","هک","هکر","ethical hacking","نفوذ","تست نفوذ","penetration testing","رمزنگاری","رمز نگاری","رمز عبور","پسورد","password","فیشینگ","phishing","بدافزار","ویروس","malware","vpn","فایروال","دیواره آتش","حمله ddos","حملات","محافظت","حفاظت از اطلاعات","حریم خصوصی","اینترنت امن","شبکه دانشگاه","شبکه های کامپیوتری","wifi","وای فای","احراز هویت","دفاع سایبری","شروع امنیت"]
+      },
+      {
+        title: "رباتیک با آردوینو",
+        author: "سینا جعفری",
+        year: "۱۴۰۰",
+        shelf: "مهندسی / ر-۵",
+        status: "موجود",
+        category: "سخت‌افزار",
+        level: "مقدماتی",
+        color: "#3e5c4a",
+        description: "وصل کردن حسگر و موتور و نوشتن کد کوتاه برای یک ربات کوچک.",
+        keywords: ["رباتیک","ربات","آردوینو","arduino","الکترونیک","سخت افزار","حسگر","موتور","کد","کدنویسی","کد نویسی","برنامه نویسی","مبتدی","شروع","ساده","نوجوان","دانشجو","پروژه","آموزش رباتیک","آموزش آردوینو","robotics","robot","arduino","ساخت ربات","ربات سازی","ربات کوچک","میکروکنترلر","microcontroller","برد الکترونیکی","مدار","مدار الکترونیکی","led","ال ای دی","سنسور","sensor","سروو","servo","راه اندازی موتور","ربات خط پیرو","ربات مسیریاب","پروژه الکترونیک","پروژه سخت افزاری","stem","استم","مسابقه ربات","دانش آموز","مدرسه","بردبورد","کد آردوینو"]
+      },
+      {
+        title: "اینترنت اشیا به زبان ساده",
+        author: "لیلا بهمنی",
+        year: "۱۴۰۳",
+        shelf: "مهندسی / ا-۱۴",
+        status: "موجود",
+        category: "سخت‌افزار",
+        level: "مقدماتی",
+        color: "#355e55",
+        description: "اتصال وسیله‌های کوچک به شبکه و خواندن داده حسگر با پایتون.",
+        keywords: ["اینترنت اشیا","اینترنت چیزها","iot","حسگر","شبکه","پایتون","ساده","شروع","مقدماتی","مبتدی","دانشجو","داده","سخت افزار","پروژه","وسایل هوشمند","internet of things","iot","اینترنت اشیاء","خانه هوشمند","smart home","شهر هوشمند","سنسور","حسگر دما","حسگر رطوبت","esp32","esp8266","raspberry pi","رزبری پای","رزبری","mqtt","شبکه حسگر","wifi","وای فای","بلوتوث","ارتباط بی سیم","اتصال دستگاه","جمع آوری داده","داده حسگر","پایش","مانیتورینگ","کنترل از راه دور","دستگاه هوشمند","پروژه iot","پایتون و سخت افزار","cloud","کشاورزی هوشمند"]
+      },
+      {
+        title: "پروژه‌های کوچک پایتون",
+        author: "کامران نیکو",
+        year: "۱۴۰۲",
+        shelf: "علوم کامپیوتر / پ-۹",
+        status: "موجود",
+        category: "برنامه‌نویسی",
+        level: "مقدماتی",
+        color: "#1e6b4a",
+        description: "تمرین کدنویسی پایتون برای دانشجوی مبتدی؛ مخاطب این کتاب کودک نیست.",
+        keywords: ["پایتون","python","پروژه","تمرین","مثال","مبتدی","شروع","ساده","دانشجو","کدنویسی","کد نویسی","برنامه نویسی","برنامه‌نویسی","اسکریپت","دانشگاه","پروژه پایتون","پروژه های کوچک","پروژه کوچک","تمرین پایتون","مثال پایتون","تمرین برنامه نویسی","یادگیری پایتون","آموزش پایتون","شروع پایتون","پایتون مقدماتی","پایتون برای مبتدی","پایتون برای دانشجو","اسکریپت نویسی","کد نمونه","ماشین حساب","ساخت بازی با پایتون","ربات تلگرام","وب اسکرپینگ","اتوماسیون","کار با فایل","پروژه کلاسی","پروژه درسی","پروژه دانشجویی","تمرین عملی","عملی","hands on","project","practice","beginner"]
+      },
+      {
+        title: "قصه‌های علمی برای کودکان",
+        author: "شیرین داوودی",
+        year: "۱۳۹۹",
+        shelf: "کودک / ق-۳",
+        status: "موجود",
+        category: "کودک",
+        level: "کودک",
+        color: "#b5813a",
+        description: "داستان کوتاه درباره نور، آب و آسمان برای خواندن با صدای بلند.",
+        keywords: ["قصه","داستان","علمی","علم","کودکان","کودک","بچه","بچه ها","سن کم","کم سن","خردسال","دبستان","ساده","سرگرمی","فیزیک ساده","آسمان","طبیعت","kids","قصه های علمی","داستان علمی","داستان کودکانه","قصه کودکانه","قصه برای کودک","داستان برای بچه","کتاب داستان","کتاب قصه","علم برای کودکان","علوم کودکان","علم ساده","فیزیک برای کودکان","نور","آب","چرخه آب","ستاره","فضا","ستاره شناسی","خورشید","ماه","هوا","باران","رنگین کمان","طبیعت","حیوانات","خواندن با صدای بلند","قبل از خواب","داستان قبل خواب","کتاب تصویری","کتاب خردسال","پیش دبستان","ابتدایی","دانش آموز","مدرسه","فرزندم","kids","children","story","science","stories"]
+      },
+      {
+        title: "روانشناسی رشد کودک",
+        author: "دکتر نازنین راد",
+        year: "۱۳۹۸",
+        shelf: "علوم تربیتی / ر-۲",
+        status: "موجود",
+        category: "علوم انسانی",
+        level: "متوسط",
+        color: "#8d5b73",
+        description: "مرحله‌های رشد از خردسالی تا نوجوانی برای درس روانشناسی و والدین.",
+        keywords: ["روانشناسی","رشد","کودک","کودکان","سن کم","کم سن","خردسال","نوجوان","تربیت","والدین","رفتار","دانشجو","علوم تربیتی","سن پایین","روان شناسی رشد","رشد کودک","رشد کودکان","تربیت کودک","تربیت فرزند","فرزند پروری","پرورش کودک","روانشناسی کودک","روان شناسی کودک","رفتار کودک","رشد شناختی","رشد اجتماعی","رشد عاطفی","پیاژه","piaget","اریکسون","دلبستگی","نوپا","نوزاد","نوجوانی","بلوغ","مراحل رشد","مراحل رشد کودک","مادر","پدر","مربی","مربی مهد","معلم","مهد کودک","پیش دبستان","مشکلات رفتاری","child development","developmental psychology","psychology","parenting","درس روانشناسی رشد","درس روان شناسی","کودک پروری"]
+      },
+      {
+        title: "روش تحقیق برای دانشجویان",
+        author: "دکتر مسعود کیانی",
+        year: "۱۴۰۰",
+        shelf: "مرجع / ر-۱",
+        status: "موجود",
+        category: "پژوهش",
+        level: "متوسط",
+        color: "#4d5d57",
+        description: "از سؤال تحقیق تا پروپوزال و ارجاع منبع، برای درس روش تحقیق.",
+        keywords: ["روش تحقیق","تحقیق","پژوهش","پروپوزال","پایان نامه","مقاله","منبع","ارجاع","دانشجو","دانشگاه","سوال","نگارش","ساده","شروع","درس","research methodology","research methods","روش پژوهش","روش تحقیق در علوم","نوشتن پروپوزال","پروپوزال نویسی","پایان نامه نویسی","نوشتن پایان نامه","مقاله نویسی","نوشتن مقاله","مرور ادبیات","پیشینه پژوهش","فرضیه","سوال پژوهش","پرسشنامه","نمونه گیری","روش کمی","روش کیفی","منبع نویسی","ارجاع دهی","رفرنس","reference","citation","apa","استناد","اخلاق پژوهش","کارشناسی ارشد","ارشد","دکتری","تحقیق دانشگاهی","پروژه پژوهشی","طرح پژوهشی","درس روش تحقیق","پژوهشگر","thesis","proposal"]
+      },
+      {
+        title: "زبان انگلیسی برای مقاله‌نویسی",
+        author: "هستی مراد",
+        year: "۱۴۰۱",
+        shelf: "زبان / ز-۶",
+        status: "موجود",
+        category: "زبان",
+        level: "متوسط",
+        color: "#3f5f73",
+        description: "جمله آکادمیک، چکیده و واژه‌های پرکاربرد مقاله انگلیسی.",
+        keywords: ["زبان انگلیسی","انگلیسی","english","مقاله","مقاله نویسی","آکادمیک","نگارش","رایتینگ","writing","دانشجو","واژه","چکیده","دانشگاه","پژوهش","academic writing","english writing","مقاله انگلیسی","نوشتن مقاله انگلیسی","نگارش انگلیسی","رایتینگ انگلیسی","زبان تخصصی","زبان تخصصی کامپیوتر","انگلیسی دانشگاهی","انگلیسی آکادمیک","eap","abstract","چکیده نویسی","نوشتن چکیده","جمله سازی","جملات آکادمیک","لغات آکادمیک","واژگان","واژگان تخصصی","لغت","گرامر","پارافریز","paraphrase","ژورنال","journal","مقاله علمی","نگارش علمی","نگارش مقاله","ترجمه مقاله","ارشد","دکتری","ایمیل آکادمیک","ielts","آیلتس","toefl"]
+      },
+      {
+        title: "مدیریت زمان در فصل امتحان",
+        author: "رویا صالحی",
+        year: "۱۴۰۲",
+        shelf: "مهارت / م-۴",
+        status: "موجود",
+        category: "مهارت",
+        level: "عمومی",
+        color: "#6a6248",
+        description: "برنامه مطالعه، تمرکز و کم کردن تعلل برای شب‌های امتحان.",
+        keywords: ["مدیریت زمان","زمان","امتحان","مطالعه","تمرکز","تعلل","دانشجو","دانشگاه","بهره وری","برنامه ریزی","استرس","ساده","مهارت","time management","برنامه مطالعه","برنامه ریزی مطالعه","برنامه ریزی درسی","برنامه ریزی روزانه","فصل امتحانات","شب امتحان","امتحانات","آمادگی امتحان","مطالعه موثر","مطالعه مفید","روش مطالعه","تکنیک مطالعه","تمرکز حواس","حواس پرتی","اهمال کاری","اهمال","عقب انداختن کارها","پومودورو","pomodoro","انگیزه","خود انضباطی","نظم","productivity","عادت","فشار درسی","کنکور","مهارت نرم","مهارت های نرم","soft skills","مهارت زندگی","استرس امتحان","زمان بندی"]
+      },
+      {
+        title: "سلامت روان دانشجویان",
+        author: "دکتر پریسا نوروزی",
+        year: "۱۴۰۳",
+        shelf: "روانشناسی / س-۸",
+        status: "موجود",
+        category: "روانشناسی",
+        level: "عمومی",
+        color: "#7d5368",
+        description: "اضطراب امتحان، خواب و کمک گرفتن وقتی فشار درس زیاد می‌شود.",
+        keywords: ["سلامت روان","روان","روانشناسی","اضطراب","استرس","افسردگی","خواب","دانشجو","دانشگاه","امتحان","فشار","کمک","مشاوره","سلامت روان","بهداشت روان","روان شناسی","اضطراب امتحان","استرس درسی","غمگین","خستگی","فرسودگی","فرسودگی تحصیلی","burnout","بی خوابی","مشکل خواب","آرامش","آرام سازی","ریلکسیشن","مدیتیشن","ذهن آگاهی","mindfulness","مشاور","روانپزشک","روانشناس","کمک گرفتن","کمک روانی","حمایت روانی","فشار روانی","تنهایی","دلتنگی","غربت","دانشجوی خوابگاهی","مشکلات دانشجویی","مهارت های مقابله","mental health","anxiety","stress","depression","کنار آمدن با استرس"]
+      },
+      {
+        title: "فیزیک پایه ۱",
+        author: "دکتر آرمان توکلی",
+        year: "۱۳۹۶",
+        shelf: "علوم پایه / ف-۱",
+        status: "موجود",
+        category: "علوم پایه",
+        level: "مقدماتی",
+        color: "#3a5270",
+        description: "حرکت، نیرو و انرژی با مسئله‌های درس فیزیک عمومی.",
+        keywords: ["فیزیک","فیزیک پایه","مکانیک","نیرو","حرکت","انرژی","درس","دانشجو","دانشگاه","مسئله","علوم پایه","شروع","مقدماتی","فیزیک 1","فیزیک ۱","فیزیک عمومی","فیزیک عمومی ۱","فیزیک پایه 1","فیزیک دانشگاهی","مکانیک کلاسیک","نیوتن","قوانین نیوتن","سرعت","شتاب","جابجایی","سینماتیک","دینامیک","کار و انرژی","تکانه","اندازه حرکت","گرانش","جاذبه","اصطکاک","چرخش","گشتاور","نوسان","physics","mechanics","مسئله فیزیک","حل مسئله فیزیک","تمرین فیزیک","امتحان فیزیک","درس فیزیک","مهندسی"]
+      },
+      {
+        title: "شیمی عمومی",
+        author: "دکتر لادن پور",
+        year: "۱۳۹۵",
+        shelf: "علوم پایه / ش-۲",
+        status: "امانت",
+        category: "علوم پایه",
+        level: "مقدماتی",
+        color: "#3e6a58",
+        description: "اتم، پیوند و واکنش برای آزمایشگاه شیمی عمومی.",
+        keywords: ["شیمی","شیمی عمومی","اتم","پیوند","واکنش","آزمایشگاه","درس","دانشجو","دانشگاه","علوم پایه","مقدماتی","مولکول","شیمی 1","شیمی ۱","شیمی دانشگاهی","chemistry","general chemistry","جدول تناوبی","عنصر","ساختار اتم","پیوند شیمیایی","پیوند کووالانسی","واکنش شیمیایی","موازنه","استوکیومتری","مول","محلول","اسید و باز","اسید","باز","ترمودینامیک شیمیایی","تعادل شیمیایی","الکتروشیمی","گاز","آزمایشگاه شیمی","آزمایش","کار در آزمایشگاه","ایمنی آزمایشگاه","درس شیمی","امتحان شیمی","مسئله شیمی","مهندسی","مولکول ها"]
+      },
+      {
+        title: "تاریخ ایران معاصر",
+        author: "دکتر جواد امیری",
+        year: "۱۳۹۴",
+        shelf: "تاریخ / ت-۷",
+        status: "موجود",
+        category: "علوم انسانی",
+        level: "متوسط",
+        color: "#6e5340",
+        description: "روایت رویدادهای ایران از مشروطه تا دهه‌های اخیر برای درس تاریخ.",
+        keywords: ["تاریخ","ایران","معاصر","مشروطه","رویداد","دانشجو","دانشگاه","علوم انسانی","سیاست","درس","کتاب تاریخ","تاریخ معاصر","تاریخ معاصر ایران","history","iran history","تاریخ ایران","قاجار","قاجاریه","پهلوی","رضا شاه","انقلاب","انقلاب مشروطه","جنبش مشروطه","نهضت ملی","ملی شدن نفت","کودتای ۲۸ مرداد","انقلاب اسلامی","جنگ","تاریخ سیاسی","تاریخ اجتماعی","صد سال اخیر","وقایع تاریخی","رویدادهای تاریخی","حوادث تاریخی","درس تاریخ","امتحان تاریخ","درس عمومی","تاریخ دانشگاهی","مورخ","روایت تاریخی"]
+      },
+      {
+        title: "اقتصاد خرد",
+        author: "دکتر شبنم والی",
+        year: "۱۳۹۹",
+        shelf: "اقتصاد / الف-۳",
+        status: "موجود",
+        category: "علوم انسانی",
+        level: "متوسط",
+        color: "#5c6840",
+        description: "عرضه، تقاضا و انتخاب مصرف‌کننده برای شروع درس اقتصاد.",
+        keywords: ["اقتصاد","اقتصاد خرد","بازار","عرضه","تقاضا","قیمت","مصرف کننده","دانشجو","درس","دانشگاه","ساده","شروع","مقدماتی","microeconomics","economics","مبانی اقتصاد","اصول اقتصاد","اقتصاد مقدماتی","اقتصاد برای مبتدی","درس اقتصاد","عرضه و تقاضا","منحنی عرضه","منحنی تقاضا","تعادل بازار","قیمت گذاری","هزینه","هزینه فرصت","کشش","کشش قیمتی","مطلوبیت","رفتار مصرف کننده","انتخاب مصرف کننده","بنگاه","تولید","رقابت","انحصار","بازار رقابتی","تحلیل بازار","دانشجوی اقتصاد","اقتصاد دانشگاهی"]
+      },
+      {
+        title: "هوش مصنوعی به زبان ساده",
+        author: "امیر رضایی",
+        year: "۱۴۰۳",
+        shelf: "علوم کامپیوتر / ه-۱۴",
+        status: "امانت",
+        backDays: 5,
+        category: "هوش مصنوعی",
+        level: "مقدماتی",
+        color: "#1f4e79",
+        description: "معرفی مفاهیم یادگیری ماشین و شبکه عصبی بدون فرمول سنگین، همراه با مثال‌های روزمره.",
+        keywords: ["هوش مصنوعی", "یادگیری ماشین", "ai", "شبکه عصبی", "مبتدی", "شروع", "ساده", "machine learning"]
+      },
+      {
+        title: "آمار کاربردی برای تحلیل داده",
+        author: "نگین کاظمی",
+        year: "۱۴۰۲",
+        shelf: "ریاضی / آ-۱۹",
+        status: "امانت",
+        backDays: 9,
+        category: "داده",
+        level: "متوسط",
+        color: "#2a6a62",
+        description: "آمار کاربردی برای تحلیل داده؛ از توزیع‌ها و آزمون فرض تا مدل‌سازی ساده با مثال واقعی.",
+        keywords: ["آمار", "احتمال", "علم داده", "داده", "تحلیل داده", "پروژه داده", "آزمون فرض", "statistics"]
+      },
+      {
+        title: "امنیت شبکه عملی",
+        author: "کامران صادقی",
+        year: "۱۴۰۱",
+        shelf: "علوم کامپیوتر / ش-۲۸",
+        status: "امانت",
+        backDays: 2,
+        category: "شبکه",
+        level: "پیشرفته",
+        color: "#7a3e3e",
+        description: "راهنمای عملی ایمن‌سازی شبکه: فایروال، رمزنگاری، تست نفوذ و پایش تهدیدها.",
+        keywords: ["امنیت شبکه", "شبکه", "امنیت", "هک", "فایروال", "رمزنگاری", "دانشجو", "network security"]
+      },
+      {
+        title: "طراحی پایگاه داده",
+        author: "لیلا حیدری",
+        year: "۱۴۰۳",
+        shelf: "علوم کامپیوتر / پ-۳۱",
+        status: "امانت",
+        backDays: 12,
+        category: "داده",
+        level: "متوسط",
+        color: "#6d4b16",
+        description: "اصول مدل‌سازی داده، نرمال‌سازی و نوشتن پرس‌وجوهای SQL برای پروژه‌های دانشگاهی و کاری.",
+        keywords: ["پایگاه داده", "دیتابیس", "sql", "مدل سازی داده", "نرمال سازی", "داده", "database"]
+      }
+    ];
+
+    const STOP = new Set("از به در با برای که این آن یک یه یه را رو و یا تا هم های ها می لطفا لطفاً می‌خواهم میخواهم میخوام می‌خوام بخواهم خواهم کن بده بدید بدهید نشون نشان معرفی درباره درمورد راجع روی تو من ما منبع منابع کتاب کتابی کتابها کتاب‌ها دنبال هستم است هست می‌شود میشود خیلی یکم کمی چیزی چیز خوب مناسب مرتبط بگرد جستجو جستوجو پیدا کردن کنم کنید می‌خواهم یک منبع لطفاً می‌گردم برام واسم احتیاج دارم لازم دارم می‌خوام".split(/\s+/));
+
+    function norm(value) {
+      return String(value || "")
+        .toLowerCase()
+        .replace(/[\u200c\u200d]/g, "")
+        .replace(/ي/g, "ی")
+        .replace(/ك/g, "ک")
+        .replace(/ة/g, "ه")
+        .replace(/[^\p{L}\p{N}\s]/gu, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+    function compact(value) {
+      return norm(value).replace(/\s+/g, "");
+    }
+
+    const prepBook = ((book) => {
+      const keys = [...new Set(book.keywords.map(norm).filter(Boolean))];
+      return {
+        ...book,
+        titleNorm: norm(book.title),
+        descNorm: norm(book.description),
+        keys,
+        keySet: new Set(keys),
+        compactSet: new Set(keys.map(compact))
+      };
+    });
+    const PREPARED = BOOKS.map(prepBook);
+
+    
+
+function tokensOf(query) {
+      return norm(query).split(" ").filter((word) => word && !STOP.has(word));
+    }
+
+    function phrasesOf(words) {
+      const phrases = [];
+      for (let size = 1; size <= 3; size++) {
+        for (let i = 0; i <= words.length - size; i++) {
+          phrases.push(words.slice(i, i + size).join(" "));
+        }
+      }
+      return phrases;
+    }
+
+    function scoreBook(book, words) {
+      if (!words.length) return null;
+      let score = 0;
+      const matched = [];
+      const seen = new Set();
+      const titleTokens = book.titleNorm.split(" ").filter(Boolean);
+      const descTokens = new Set(book.descNorm.split(" ").filter(Boolean));
+      const titlePacked = compact(book.titleNorm);
+
+      for (const phrase of phrasesOf(words)) {
+        const packed = compact(phrase);
+        const multi = phrase.includes(" ");
+        let weight = 0;
+
+        if (multi) {
+          if (book.keySet.has(phrase) || book.compactSet.has(packed)) weight = 8;
+          else if (packed.length >= 5 && titlePacked.includes(packed)) weight = 10;
+        } else if (packed.length < 3 && !book.keySet.has(phrase) && !book.compactSet.has(packed)) {
+          weight = 0;
+        } else {
+          const inTitle = titleTokens.some((token) => token === phrase || compact(token) === packed);
+          const inKeys = book.keySet.has(phrase) || book.compactSet.has(packed);
+          const prefix = packed.length >= 4 && book.keys.some((key) => {
+            const ck = compact(key);
+            return ck.length > packed.length && ck.startsWith(packed);
+          });
+          if (inTitle) weight = 9;
+          else if (inKeys) weight = 5;
+          else if (prefix) weight = 3;
+          else if (descTokens.has(phrase)) weight = 2;
+        }
+
+        if (!weight || seen.has(phrase)) continue;
+        seen.add(phrase);
+        matched.push(phrase);
+        score += weight;
+      }
+      if (!score) return null;
+      return { book, score, matched };
+    }
+
+    
+
+    /* ===================== ماکت محصول ===================== */
+    const USERS = {
+      user:  { pass: "123", role: "user",  name: "کاربر نمونه" },
+      admin: { pass: "123", role: "admin", name: "مدیر کتابخانه" }
+    };
+    let session = null;          // { username, role, name }
+    let loans = [];              // { title, due }
+    let searchLog = [];          // { q, n, t }
+    let lastView = { mode: "all", items: null, raw: "" };
+
+    const $ = (s) => document.querySelector(s);
+    const fa = (n) => Number(n).toLocaleString("fa-IR");
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const qEl = $("#q"), summary = $("#summary"), count = $("#count"), results = $("#results");
+
+    function toast(msg) {
+      const t = $("#toast"); t.textContent = msg; t.hidden = false;
+      clearTimeout(toast.id); toast.id = setTimeout(() => (t.hidden = true), 2200);
+    }
+    function saveSession() { try { session ? sessionStorage.setItem("lib_s", JSON.stringify(session)) : sessionStorage.removeItem("lib_s"); } catch (e) {} }
+    function loadSession() { try { return JSON.parse(sessionStorage.getItem("lib_s")); } catch (e) { return null; } }
+
+    /* ---------- ورود / خروج ---------- */
+    $("#login-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = $("#u").value.trim().toLowerCase(), pass = $("#p").value;
+      const acc = USERS[name];
+      if (!acc || acc.pass !== pass) { $("#login-err").textContent = "نام کاربری یا رمز عبور اشتباه است."; return; }
+      session = { username: name, role: acc.role, name: acc.name };
+      saveSession(); enterApp();
+    });
+    document.querySelectorAll("[data-fill]").forEach((b) => b.addEventListener("click", () => {
+      $("#u").value = b.dataset.fill; $("#p").value = "123"; $("#login-err").textContent = "";
+    }));
+    $("#logout").addEventListener("click", () => {
+      session = null; saveSession(); $("#chat").hidden = true; chatBody.innerHTML = "";
+      $("#app").hidden = true; $("#login-view").hidden = false;
+      $("#u").value = ""; $("#p").value = ""; $("#login-err").textContent = "";
+    });
+
+    function enterApp() {
+      $("#login-view").hidden = true; $("#app").hidden = false;
+      $("#who-name").textContent = session.name;
+      $("#who-role").textContent = session.role === "admin" ? "ادمین" : "کاربر";
+      const items = [["home", "صفحه اصلی"], ["hall", "ظرفیت و رزرو سالن"]];
+      items.push(session.role === "admin" ? ["admin", "پنل مدیریت"] : ["loans", "امانت‌های من"]);
+      $("#nav").innerHTML = items.map(([k, t]) => `<button type="button" data-view="${k}">${t}</button>`).join("");
+      $("#nav").querySelectorAll("button").forEach((b) => b.addEventListener("click", () => go(b.dataset.view)));
+      qEl.value = ""; go("home");
+    }
+
+    let curView = "home";
+    function go(view) {
+      curView = view;
+      ["home", "hall", "loans", "admin"].forEach((v) => ($("#v-" + v).hidden = v !== view));
+      document.querySelectorAll("#nav button").forEach((b) => b.classList.toggle("on", b.dataset.view === view));
+      updSim();
+      if (view === "home") { renderAlerts(); showAll(); }
+      if (view === "hall") renderHall();
+      if (view === "loans") renderLoans();
+      if (view === "admin") renderAdmin();
+      window.scrollTo(0, 0);
+    }
+
+    /* ---------- کمک‌تابع‌های داده ---------- */
+    function setStatus(title, status) {
+      [BOOKS, PREPARED].forEach((arr) => arr.forEach((b) => { if (b.title === title) b.status = status; }));
+    }
+    function isMine(title) { return loans.some((l) => l.title === title); }
+
+    /* ---------- نمایش کتاب‌ها ---------- */
+    function actionsFor(book) {
+      if (!session || session.role === "admin") return "";
+      const tt = esc(book.title);
+      if (isMine(book.title)) return `<button class="btn sm ghost" data-act="return" data-t="${tt}">بازگرداندن</button>`;
+      if (book.status === "موجود") return `<button class="btn sm" data-act="borrow" data-t="${tt}">امانت گرفتن</button>`;
+      const q = queueOf(book.title);
+      return myQueue.has(book.title)
+        ? `<button class="btn sm gold" data-act="queue" data-t="${tt}">در صف هستید (نفر ${fa(q)}) · لغو</button>`
+        : `<button class="btn sm ghost" data-act="queue" data-t="${tt}">نوبت‌گیری${q ? " (" + fa(q) + " نفر در صف)" : ""}</button>`;
+    }
+
+    function render(items, mode) {
+      count.textContent = items.length ? fa(items.length) + " کتاب" : "";
+      if (!items.length) {
+        results.innerHTML = '<div class="empty">کتابی با این توصیف در فهرست نمونه پیدا نشد.<br>کلمه‌های موضوع را عوض کنید؛ مثلاً «کد نویسی» یا «سن کم».</div>';
+        return;
+      }
+      const top = Math.max(...items.map((item) => item.score || 1));
+      results.innerHTML = items.map((item) => {
+        const book = item.book;
+        const pct = Math.max(18, Math.round((item.score / top) * 100));
+        const reasons = mode === "search"
+          ? item.matched.slice(0, 8).map((word) => `<span class="tag">${esc(word)}</span>`).join("")
+          : `<span class="tag soft">${book.level}</span><span class="tag soft">${book.category}</span>`;
+        const near = mode === "search"
+          ? `<div class="pct">درصد تطابق: ${fa(pct)}٪</div><div class="bar" title="نزدیکی به درخواست"><i style="width:${pct}%"></i></div>`
+          : "";
+        return `<article class="card">
+          <div class="mark" style="background:${book.color}">${book.category}</div>
+          <div>
+            <h2>${esc(book.title)}</h2>
+            <p class="by">${esc(book.author)} · ${book.year} · ${book.level}</p>
+            <p class="desc">${esc(book.description)}</p>
+            <div class="tags">${reasons}</div>
+            ${near}
+            <div class="foot">
+              <span>${book.shelf}</span>
+              <span class="${book.status === "موجود" ? "status-ok" : "status-no"}">${book.status === "موجود" ? "قابل امانت" : "الان در امانت است"}</span>
+            </div>
+            <div class="actions">${actionsFor(book)}</div>
+          </div>
+        </article>`;
+      }).join("");
+    }
+
+    function search() {
+      const raw = qEl.value.trim();
+      if (!raw) { showAll(); return; }
+      const words = tokensOf(raw);
+      summary.textContent = "نتیجه برای: «" + raw + "»";
+      const ranked = PREPARED
+        .map((book) => scoreBook(book, words))
+        .filter(Boolean)
+        .sort((a, b) => b.score - a.score || a.book.title.localeCompare(b.book.title, "fa"));
+      const best = ranked.length ? ranked[0].score : 0;
+      const found = ranked.filter((item) => item.score >= best * 0.45);
+      searchLog.unshift({ q: raw, n: found.length, t: new Date().toLocaleTimeString("fa-IR", { hour: "2-digit", minute: "2-digit" }) });
+      searchLog = searchLog.slice(0, 10);
+      lastView = { mode: "search", items: found };
+      render(found, "search");
+    }
+
+    function showAll() {
+      qEl.value = "";
+      summary.textContent = "فهرست کامل؛ " + fa(PREPARED.length) + " کتاب.";
+      lastView = { mode: "all" };
+      render(PREPARED.map((book) => ({ book, score: 1, matched: [] })), "all");
+    }
+
+    function refreshHome() {
+      renderAlerts();
+      if (lastView.mode === "search") {
+        // به‌روزرسانی وضعیت دکمه‌ها بدون تکرار جست‌وجو
+        const items = lastView.items.map((it) => ({ ...it, book: PREPARED.find((b) => b.title === it.book.title) || it.book }));
+        lastView.items = items; render(items, "search");
+      } else { showAll(); }
+    }
+
+    $("#go").addEventListener("click", search);
+    $("#all").addEventListener("click", showAll);
+    qEl.addEventListener("keydown", (e) => { if (e.key === "Enter") search(); });
+    document.querySelectorAll(".hint").forEach((b) => b.addEventListener("click", () => { qEl.value = b.dataset.q; search(); }));
+
+    /* ---------- امانت ---------- */
+    document.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-act]"); if (!btn) return;
+      const title = btn.dataset.t, act = btn.dataset.act;
+      if (act === "borrow") {
+        const due = today().getTime() + 14 * DAY;
+        loans.push({ title, due, renewed: false }); setStatus(title, "امانت"); myQueue.delete(title);
+        DEMAND[title] = (DEMAND[title] || 0) + 1;
+        toast("کتاب امانت گرفته شد. سررسید: " + pd(due)); refreshHome();
+      }
+      if (act === "return") {
+        const l = loans.find((x) => x.title === title), s = l ? loanState(l) : { fee: 0 };
+        loans = loans.filter((x) => x.title !== title); setStatus(title, "موجود");
+        let msg = "کتاب بازگردانده شد.";
+        if (s.fee) msg += " جریمه دیرکرد: " + fa(s.fee) + " تومان.";
+        if ((QUEUE[title] || 0) > 0) { QUEUE[title]--; msg += " به نفر اول صف اطلاع داده شد."; }
+        toast(msg);
+        if (!$("#v-loans").hidden) { renderLoans(); renderAlerts(); } else refreshHome();
+      }
+      if (act === "queue") {
+        myQueue.has(title) ? myQueue.delete(title) : myQueue.add(title);
+        toast(myQueue.has(title) ? "در صف انتظار این کتاب ثبت شدید؛ با موجود شدن اطلاع می‌دهیم." : "از صف انتظار خارج شدید."); refreshHome();
+      }
+      if (act === "renew") {
+        const l = loans.find((x) => x.title === title);
+        if (l) { l.due += 7 * DAY; l.renewed = true; toast("امانت تا " + pd(l.due) + " تمدید شد."); renderLoans(); renderAlerts(); }
+      }
+      if (act === "remind") {
+        const r = odRows[+btn.dataset.i]; if (r) { remSent.add(r.member + "|" + r.title); toast("یادآوری برای " + r.member + " ارسال شد."); renderAdmin(); }
+      }
+      if (act === "del") {
+        if (!confirm("این کتاب از فهرست حذف شود؟")) return;
+        [BOOKS, PREPARED].forEach((arr) => { const i = arr.findIndex((b) => b.title === title); if (i > -1) arr.splice(i, 1); });
+        toast("کتاب حذف شد."); renderAdmin();
+      }
+      if (act === "toggle") {
+        const b = BOOKS.find((x) => x.title === title);
+        setStatus(title, b.status === "موجود" ? "امانت" : "موجود"); renderAdmin();
+      }
+    });
+
+    function renderLoans() {
+      renderLoanAlerts();
+      const box = $("#loans-list"), items = loans.filter((l) => PREPARED.some((b) => b.title === l.title));
+      if (!items.length) { box.innerHTML = '<div class="empty">هنوز کتابی امانت نگرفته‌اید.<br>از صفحه اصلی یک کتاب انتخاب کنید.</div>'; return; }
+      box.innerHTML = items.map((l) => {
+        const b = PREPARED.find((x) => x.title === l.title), s = loanState(l), tt = esc(b.title);
+        const chip = s.late ? `<span class="chip-s red">${fa(s.late)} روز دیرکرد</span>`
+          : s.left <= 3 ? `<span class="chip-s orange">${s.left === 0 ? "امروز سررسید است" : fa(s.left) + " روز تا سررسید"}</span>`
+          : `<span class="chip-s green">${fa(s.left)} روز تا سررسید</span>`;
+        const why = l.renewed ? "قبلاً یک بار تمدید شده است" : s.late ? "کتاب دیرکرد دارد" : queueOf(b.title) > 0 ? "نفر بعدی در صف این کتاب است" : "";
+        return `<article class="card">
+          <div class="mark" style="background:${b.color}">${b.category}</div>
+          <div><h2>${esc(b.title)}</h2><p class="by">${esc(b.author)} · ${b.shelf}</p>
+            <div class="foot"><span>سررسید: <strong>${pd(l.due)}</strong></span>${chip}</div>
+            ${s.fee ? `<div class="feebox">جریمه تا امروز: ${fa(s.fee)} تومان (${fa(SET.fee)} تومان × ${fa(s.late)} روز)</div>` : ""}
+            <div class="actions">
+              <button class="btn sm" data-act="renew" data-t="${tt}" ${why ? "disabled" : ""}>تمدید ۷ روزه</button>
+              <button class="btn sm ghost" data-act="return" data-t="${tt}">بازگرداندن</button>
+            </div>
+            ${why ? `<div style="font-size:12.5px;color:var(--muted);margin-top:6px">امکان تمدید ندارد: ${why}.</div>` : ""}
+          </div></article>`;
+      }).join("");
+    }
+
+    /* ---------- پنل مدیریت ---------- */
+    function renderAdmin() {
+      const total = BOOKS.length, out = BOOKS.filter((b) => b.status !== "موجود").length;
+      $("#stats").innerHTML = [
+        [total, "کل کتاب‌ها"], [total - out, "موجود برای امانت"], [out, "در امانت"], [searchLog.length, "جست‌وجوی ثبت‌شده"]
+      ].map(([n, t]) => `<div class="stat"><b>${fa(n)}</b><span>${t}</span></div>`).join("");
+      $("#admin-rows").innerHTML = BOOKS.map((b) => `<tr>
+        <td>${esc(b.title)}</td><td>${esc(b.author)}</td><td>${esc(b.category)}</td>
+        <td>${fa(b.keywords.length)}</td>
+        <td class="${b.status === "موجود" ? "status-ok" : "status-no"}">${b.status === "موجود" ? "موجود" : "در امانت"}</td>
+        <td><button class="btn sm" data-act="edit" data-t="${esc(b.title)}">ویرایش</button>
+            <button class="btn sm ghost" data-act="toggle" data-t="${esc(b.title)}">تغییر وضعیت</button>
+            <button class="btn sm danger" data-act="del" data-t="${esc(b.title)}">حذف</button></td></tr>`).join("");
+      $("#search-log").innerHTML = searchLog.length
+        ? searchLog.map((s) => `<li>«${esc(s.q)}» — ${fa(s.n)} نتیجه <span style="color:var(--muted)">(${s.t})</span></li>`).join("")
+        : '<li style="color:var(--muted)">هنوز جست‌وجویی انجام نشده است.</li>';
+      $("#cat-list").innerHTML = [...new Set(BOOKS.map((b) => b.category))].map((c) => `<option value="${esc(c)}">`).join(""); renderAdminExtra();
+    }
+
+    /* ---------- فرم افزودن / ویرایش کتاب ---------- */
+    const COLORS = ["#1d5c4a", "#8a5a24", "#1f4e79", "#7a3e3e", "#3e5c4a", "#6d4b16", "#8d5b73", "#4d5d57", "#245a86"];
+    const LEVEL_KEYS = { "مقدماتی": ["مبتدی", "شروع", "ساده", "مقدماتی"], "متوسط": ["متوسط"], "پیشرفته": ["پیشرفته", "تخصصی"], "کودک": ["کودک", "کودکان", "بچه ها", "سن کم"], "عمومی": ["عمومی"] };
+    let formKeys = [], formColor = COLORS[0], editingTitle = null;
+    const F = (id) => $("#" + id);
+
+    function renderSwatches() {
+      F("swatches").innerHTML = COLORS.map((c) => `<button type="button" class="sw ${c === formColor ? "on" : ""}" data-c="${c}" style="background:${c}" aria-label="رنگ ${c}"></button>`).join("");
+    }
+    function renderChips() {
+      F("chips").innerHTML = formKeys.map((k, i) => `<span class="chip">${esc(k)}<b data-rm="${i}">×</b></span>`).join("");
+      updatePreview();
+    }
+    function addKeys(text) {
+      text.split(/[،,\n]/).map((s) => s.trim()).filter(Boolean).forEach((k) => {
+        if (!formKeys.some((x) => norm(x) === norm(k))) formKeys.push(k);
+      });
+      renderChips();
+    }
+    function suggestKeys() {
+      const src = [F("a-title").value, F("a-cat").value, F("a-desc").value].join(" ");
+      const words = norm(src).split(" ").filter((w) => w.length >= 3 && !STOP.has(w));
+      const phr = F("a-title").value.trim() ? [F("a-title").value.trim(), F("a-cat").value.trim()] : [];
+      addKeys([...phr, ...words, ...(LEVEL_KEYS[F("a-level").value] || []), "دانشجو"].filter(Boolean).join("،"));
+    }
+    function formBook() {
+      return {
+        title: F("a-title").value.trim(), author: F("a-author").value.trim(), category: F("a-cat").value.trim(),
+        level: F("a-level").value, year: F("a-year").value.trim(), shelf: F("a-shelf").value.trim(),
+        status: F("a-status").value, color: formColor, description: F("a-desc").value.trim(), keywords: [...formKeys]
+      };
+    }
+    function updatePreview() {
+      const b = formBook(); if (F("form-err")) F("form-err").textContent = "";
+      F("preview").innerHTML = `<article class="card">
+        <div class="mark" style="background:${b.color}">${esc(b.category || "دسته")}</div>
+        <div><h2>${esc(b.title || "عنوان کتاب")}</h2>
+          <p class="by">${esc(b.author || "نویسنده")} · ${esc(b.year || "—")} · ${b.level}</p>
+          <p class="desc">${esc(b.description || "توضیح کوتاه کتاب اینجا دیده می‌شود.")}</p>
+          <div class="tags">${b.keywords.slice(0, 6).map((k) => `<span class="tag">${esc(k)}</span>`).join("")}</div>
+          <div class="foot"><span>${esc(b.shelf || "قفسه")}</span><span class="${b.status === "موجود" ? "status-ok" : "status-no"}">${b.status === "موجود" ? "قابل امانت" : "الان در امانت است"}</span></div>
+        </div></article>`;
+    }
+    function resetForm() {
+      F("add-form").reset(); formKeys = []; formColor = COLORS[BOOKS.length % COLORS.length]; editingTitle = null;
+      F("a-year").value = new Date().toLocaleDateString("fa-IR", { year: "numeric" });
+      F("form-title").textContent = "افزودن کتاب جدید"; F("submit-btn").textContent = "افزودن به فهرست";
+      F("cancel-edit").hidden = true; F("form-err").textContent = "";
+      renderSwatches(); renderChips();
+    }
+    function loadForm(title) {
+      const b = BOOKS.find((x) => x.title === title); if (!b) return;
+      editingTitle = title;
+      F("a-title").value = b.title; F("a-author").value = b.author; F("a-cat").value = b.category;
+      F("a-level").value = b.level; F("a-year").value = b.year; F("a-shelf").value = b.shelf;
+      F("a-status").value = b.status; F("a-desc").value = b.description;
+      formColor = b.color; formKeys = [...b.keywords];
+      F("form-title").textContent = "ویرایش کتاب: " + b.title; F("submit-btn").textContent = "ذخیره تغییرات";
+      F("cancel-edit").hidden = false; F("form-err").textContent = "";
+      renderSwatches(); renderChips(); F("form-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    ["a-title", "a-author", "a-cat", "a-year", "a-shelf", "a-desc"].forEach((id) => F(id).addEventListener("input", updatePreview));
+    ["a-level", "a-status"].forEach((id) => F(id).addEventListener("change", updatePreview));
+    F("swatches").addEventListener("click", (e) => { const s = e.target.closest("[data-c]"); if (s) { formColor = s.dataset.c; renderSwatches(); updatePreview(); } });
+    F("chips").addEventListener("click", (e) => { const r = e.target.closest("[data-rm]"); if (r) { formKeys.splice(+r.dataset.rm, 1); renderChips(); } });
+    F("k-input").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === "," || e.key === "،") { e.preventDefault(); addKeys(e.target.value); e.target.value = ""; }
+      if (e.key === "Backspace" && !e.target.value && formKeys.length) { formKeys.pop(); renderChips(); }
+    });
+    F("k-input").addEventListener("blur", (e) => { if (e.target.value.trim()) { addKeys(e.target.value); e.target.value = ""; } });
+    F("suggest").addEventListener("click", () => { suggestKeys(); toast("کلیدواژه‌ها از عنوان، دسته و توضیح پیشنهاد شد."); });
+    F("clear-keys").addEventListener("click", () => { formKeys = []; renderChips(); });
+    F("cancel-edit").addEventListener("click", resetForm);
+    document.addEventListener("click", (e) => { const b = e.target.closest('[data-act="edit"]'); if (b) loadForm(b.dataset.t); });
+
+    F("add-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (F("k-input").value.trim()) { addKeys(F("k-input").value); F("k-input").value = ""; }
+      const b = formBook(), err = F("form-err");
+      if (!b.title) { err.textContent = "عنوان کتاب را وارد کنید."; return; }
+      if (!b.author) { err.textContent = "نام نویسنده را وارد کنید."; return; }
+      if (!b.category) { err.textContent = "دسته‌بندی را وارد کنید."; return; }
+      if (!b.description) { err.textContent = "یک توضیح کوتاه بنویسید."; return; }
+      if (BOOKS.some((x) => x.title === b.title && x.title !== editingTitle)) { err.textContent = "کتابی با این عنوان قبلاً ثبت شده است."; return; }
+      if (!formKeys.length) { suggestKeys(); b.keywords = [...formKeys]; }
+      b.year = b.year || new Date().toLocaleDateString("fa-IR", { year: "numeric" });
+      b.shelf = b.shelf || "جدید / ن-" + fa(BOOKS.length + 1);
+      if (editingTitle) {
+        const i = BOOKS.findIndex((x) => x.title === editingTitle);
+        BOOKS[i] = b; PREPARED[i] = prepBook(b);
+        loans.forEach((l) => { if (l.title === editingTitle) l.title = b.title; });
+        toast("تغییرات ذخیره شد.");
+      } else {
+        BOOKS.push(b); PREPARED.push(prepBook(b));
+        toast("کتاب اضافه شد و همین حالا در جست‌وجو پیدا می‌شود.");
+      }
+      resetForm(); renderAdmin();
+    });
+
+    /* ---------- دستیار نمایشی ---------- */
+    const chatBody = $("#chat-body"), chatInput = $("#chat-input");
+    let chatBusy = false;
+    function botSay(html) { const d = document.createElement("div"); d.className = "msg bot"; d.innerHTML = html; chatBody.appendChild(d); chatBody.scrollTop = chatBody.scrollHeight; return d; }
+    function meSay(text) { const d = document.createElement("div"); d.className = "msg me"; d.textContent = text; chatBody.appendChild(d); chatBody.scrollTop = chatBody.scrollHeight; }
+    function openChat() {
+      $("#chat").hidden = false;
+      if (!chatBody.children.length) botSay("سلام! من دستیار کتابخانه‌ام 👋<br>بگویید دنبال چه کتابی هستید تا پیشنهاد بدهم؛ درباره شلوغی سالن و وضعیت امانت‌هایتان هم می‌توانید بپرسید.");
+      chatInput.focus();
+    }
+    function recommend(q) {
+      const ranked = PREPARED.map((b) => scoreBook(b, tokensOf(q))).filter(Boolean)
+        .sort((a, b) => b.score - a.score || a.book.title.localeCompare(b.book.title, "fa"));
+      if (!ranked.length) return "متأسفانه کتاب مرتبطی برای این درخواست پیدا نکردم. 🙁<br>می‌توانید موضوع را با کلمه‌های دیگری بنویسید؛ مثلاً «پایتون»، «آمار» یا «امنیت شبکه».";
+      const best = ranked[0].score, top = ranked.filter((r) => r.score >= best * 0.45).slice(0, 3);
+      const cards = top.map((r, i) => {
+        const pct = Math.round((r.score / best) * 100), b = r.book;
+        const why = r.matched.slice(0, 3).map((w) => "«" + esc(w) + "»").join("، ");
+        const act = session && session.role === "user" && b.status === "موجود" && !isMine(b.title)
+          ? `<button class="btn sm" data-act="borrow" data-t="${esc(b.title)}">امانت گرفتن</button>` : "";
+        return `<div class="rec ${i === 0 ? "best" : ""}"><span class="badge">${fa(pct)}٪ تطابق</span>
+          <b>${i === 0 ? "⭐ " : ""}${esc(b.title)}</b><small>${esc(b.author)} · ${b.level} · ${b.status === "موجود" ? "قابل امانت" : "الان در امانت"}</small>
+          <div style="font-size:13px;margin-top:4px">${esc(b.description)}</div>
+          <div style="font-size:12.5px;color:var(--muted);margin-top:4px">چون با ${why} ارتباط دارد.</div>
+          <div class="actions">${act}<button class="btn sm ghost" data-show="${esc(q)}">دیدن در فهرست</button></div></div>`;
+      }).join("");
+      return `برای «${esc(q)}» ${fa(top.length)} کتاب پیشنهاد می‌کنم. بهترین گزینه: <strong>«${esc(top[0].book.title)}»</strong> است:${cards}`;
+    }
+    function ask(q) {
+      q = q.trim(); if (!q || chatBusy) return;
+      chatBusy = true; meSay(q);
+      const wait = botSay('<span class="dots"><span></span><span></span><span></span></span>');
+      setTimeout(() => { wait.innerHTML = intentReply(q) || recommend(q); chatBody.scrollTop = chatBody.scrollHeight; chatBusy = false; }, 1100);
+    }
+    $("#ask-open").addEventListener("click", openChat);
+    $("#chat-close").addEventListener("click", () => ($("#chat").hidden = true));
+    $("#chat-form").addEventListener("submit", (e) => { e.preventDefault(); const v = chatInput.value; chatInput.value = ""; ask(v); });
+    $("#chat-sample").addEventListener("click", () => {
+      if (chatBusy) return;
+      const text = "کتاب مخصوص برنامه نویسی کودکان رو بگو"; chatInput.value = ""; let i = 0;
+      const timer = setInterval(() => {                       // تایپ خودکار برای نمایش
+        chatInput.value = text.slice(0, ++i);
+        if (i >= text.length) { clearInterval(timer); setTimeout(() => { chatInput.value = ""; ask(text); }, 350); }
+      }, 45);
+    });
+    document.addEventListener("click", (e) => {
+      const s = e.target.closest("[data-show]"); if (!s) return;
+      $("#chat").hidden = true; go("home"); qEl.value = s.dataset.show; search();
+    });
+
+    /* ================= ماژول ۲ و ۳: سالن مطالعه و امانت هوشمند ================= */
+    const DAY = 864e5;
+    const SET = { seats: 200, threshold: 75, fee: 5000 };
+    let simDays = 0, selKey = null;
+    const myQueue = new Set(), remind = new Set(), remSent = new Set();
+    const QUEUE = {}, DEMAND = {};
+    let myRes = [], MEMBER_LOANS = [], odRows = [];
+
+    const today = () => { const d = new Date(Date.now() + simDays * DAY); d.setHours(12, 0, 0, 0); return d; };
+    const dateAt = (i) => new Date(today().getTime() + i * DAY);
+    const ymd = (d) => d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+    const pd = (ms) => new Date(ms).toLocaleDateString("fa-IR");
+    const dateText = (d, withYear) => {
+      const p = pp(d), wd = d.toLocaleDateString("fa-IR", { weekday: "long" }), mo = d.toLocaleDateString("fa-IR", { month: "long" });
+      return wd + " " + fa(p.day) + " " + mo + (withYear ? " " + p.year.toLocaleString("fa-IR", { useGrouping: false }) : "");
+    };
+    const pf = new Intl.DateTimeFormat("en-US-u-ca-persian-nu-latn", { year: "numeric", month: "numeric", day: "numeric" });
+    function pp(d) { const o = {}; pf.formatToParts(d).forEach((p) => { if (p.type !== "literal" && p.type !== "era") o[p.type] = +p.value; }); return o; }
+    const updSim = () => { $("#sim-date").textContent = dateText(today(), true); };
+
+    /* --- مدل نمایشی پیش‌بینی شلوغی (جایگزین مدل یادگیری ماشین در محصول نهایی) --- */
+    function crowd(d) {
+      const { month: m, day: dd } = pp(d), wd = d.getDay();
+      if (wd === 5) return { closed: true, pct: 0 };
+      let L = 0.38;
+      if (m === 10 || (m === 11 && dd <= 12)) L += 0.46;      // امتحانات پایان‌ترم
+      else if (m === 3 && dd <= 28) L += 0.42;                 // امتحانات خرداد
+      else if (m === 9 && dd >= 15) L += 0.30;                 // نزدیک امتحانات
+      else if (m === 8 && dd >= 20) L += 0.18;
+      else if (m === 2 && dd >= 15) L += 0.15;
+      else if (m >= 4 && m <= 6) L -= 0.20;                    // تابستان
+      else if (m === 1 && dd <= 13) L -= 0.25;                 // نوروز
+      if (wd === 4) L *= 0.8;                                  // پنجشنبه
+      const s = d.getFullYear() * 372 + d.getMonth() * 31 + d.getDate();
+      L += (((s * 9301 + 49297) % 233280) / 233280 - 0.5) * 0.12;
+      return { closed: false, pct: Math.round(Math.max(0.12, Math.min(0.98, L)) * 100) };
+    }
+    function levelOf(p) {
+      if (p >= 85) return { t: "خیلی شلوغ", bg: "#f4c4bf" };
+      if (p >= SET.threshold) return { t: "شلوغ", bg: "#fbdcc0" };
+      if (p >= 45) return { t: "متوسط", bg: "#fbf0cf" };
+      return { t: "خلوت", bg: "#e3f1e9" };
+    }
+    const PROFILE = [0.55, 0.8, 1, 1.05, 0.9, 0.7, 0.85, 1, 1.05, 0.95, 0.8, 0.7, 0.6, 0.5];
+    const SHIFTS = [{ n: "صبح ۸ تا ۱۳", a: 0, b: 5, m: 1.05 }, { n: "عصر ۱۳ تا ۱۸", a: 5, b: 10, m: 1 }, { n: "شب ۱۸ تا ۲۲", a: 10, b: 14, m: 0.7 }];
+    const reservable = () => Math.round(SET.seats * 0.7);
+    function dayList() {
+      return [...Array(60)].map((_, i) => { const d = dateAt(i), c = crowd(d); return { i, d, key: ymd(d), c, req: !c.closed && c.pct >= SET.threshold }; });
+    }
+    function nextBusy() { return dayList().find((x) => x.req); }
+    function baseReserved(day, si) {
+      const mult = day.i <= 7 ? 1.05 : day.i <= 21 ? 0.8 : 0.5;
+      return Math.round(reservable() * Math.min(0.97, (day.c.pct / 100) * SHIFTS[si].m * mult));
+    }
+    const resOf = (key) => myRes.find((r) => r.key === key);
+    const openText = (d) => "رزرو از " + dateText(new Date(d.getTime() - 30 * DAY)) + " (۳۰ روز قبل) باز می‌شود";
+
+    function renderHall() {
+      const days = dayList();
+      if (!selKey || !days.some((x) => x.key === selKey)) selKey = (days.find((x) => x.req) || days[0]).key;
+      $("#legend").innerHTML = [["#e3f1e9", "خلوت"], ["#fbf0cf", "متوسط"], ["#fbdcc0", "شلوغ (رزرو الزامی 🔒)"], ["#f4c4bf", "خیلی شلوغ 🔒"], ["#ece8df", "تعطیل"]]
+        .map(([c, n]) => `<span><i style="background:${c}"></i>${n}</span>`).join("");
+      const groups = [];
+      days.forEach((x) => { const p = pp(x.d), k = p.year * 100 + p.month; let g = groups[groups.length - 1]; if (!g || g.k !== k) { g = { k, name: x.d.toLocaleDateString("fa-IR", { month: "long", year: "numeric" }), list: [] }; groups.push(g); } g.list.push({ ...x, pday: p.day }); });
+      $("#cal").innerHTML = groups.map((g) => {
+        const blanks = (g.list[0].d.getDay() + 1) % 7;
+        return `<div class="cal-h">${g.name}</div><div class="cal-g">${["ش", "ی", "د", "س", "چ", "پ", "ج"].map((w) => `<div class="cal-w">${w}</div>`).join("")}${"<div></div>".repeat(blanks)}` +
+          g.list.map((x) => {
+            if (x.c.closed) return `<button type="button" class="cell closed" disabled><b>${fa(x.pday)}</b><small>تعطیل</small></button>`;
+            return `<button type="button" class="cell ${x.key === selKey ? "sel" : ""}" data-day="${x.key}" style="background:${levelOf(x.c.pct).bg}"><b>${fa(x.pday)}</b><small>${fa(x.c.pct)}٪</small>${x.req ? "<i>🔒</i>" : ""}${resOf(x.key) ? '<i style="left:auto;right:3px">✓</i>' : ""}</button>`;
+          }).join("") + "</div>";
+      }).join("");
+      renderDetail(days.find((x) => x.key === selKey));
+      const allBusy = days.filter((x) => x.req), busy = [...allBusy.filter((x) => x.i <= 30).slice(0, 4), ...allBusy.filter((x) => x.i > 30).slice(0, 3)];
+      $("#busy-list").innerHTML = busy.length ? busy.map((x) => `<div class="brow" data-day="${x.key}"><span>${dateText(x.d)} <span class="lvl" style="background:${levelOf(x.c.pct).bg}">${fa(x.c.pct)}٪</span></span>
+        <small style="color:var(--muted)">${x.i === 0 ? "امروز" : fa(x.i) + " روز دیگر"} · ${x.i <= 30 ? "رزرو باز است" : "رزرو از " + dateText(new Date(x.d.getTime() - 30 * DAY))}</small></div>`).join("")
+        : '<div style="color:var(--muted);font-size:14px">در ۶۰ روز آینده روز شلوغی پیش‌بینی نشده است.</div>';
+      const isUser = session && session.role === "user";
+      $("#my-res-panel").hidden = !isUser;
+      const mine = [...myRes].sort((a, b) => a.ms - b.ms);
+      $("#my-res").innerHTML = mine.length ? mine.map((r) => `<div class="shift"><span>${dateText(new Date(r.ms))} · ${SHIFTS[r.si].n}</span><button class="btn sm danger" data-res="cancel" data-k="${r.key}">لغو</button></div>`).join("")
+        : '<div style="color:var(--muted);font-size:14px">هنوز رزروی ندارید.</div>';
+    }
+
+    function renderDetail(day) {
+      const box = $("#day-detail"), isUser = session && session.role === "user";
+      const lv = levelOf(day.c.pct), seatsUsed = Math.round(SET.seats * day.c.pct / 100), mineRes = resOf(day.key);
+      let html = `<h3>${dateText(day.d, true)}</h3>
+        <div><span class="lvl" style="background:${lv.bg}">${lv.t}</span> پیش‌بینی اشغال: <b>${fa(day.c.pct)}٪</b> (حدود ${fa(seatsUsed)} نفر از ${fa(SET.seats)} صندلی)</div>`;
+      html += day.req
+        ? `<div class="rulebox req">🔒 این روز پیش‌بینی شلوغ دارد؛ <b>ورود فقط با رزرو قبلی</b> است. ${day.i <= 30 ? "رزرو همین حالا باز است." : openText(day.d) + "."}</div>`
+        : `<div class="rulebox">ورود آزاد است و رزرو اختیاری است.</div>`;
+      html += `<div style="font-size:13px;color:var(--muted)">پیش‌بینی ساعت‌به‌ساعت</div><div class="hours">` +
+        PROFILE.map((p) => { const v = Math.min(100, Math.round(day.c.pct * p)); return `<div title="${fa(v)}٪" style="height:${v}%;background:${levelOf(v).bg};border:1px solid #d8c7a5"></div>`; }).join("") +
+        `</div><div class="hours-l">${PROFILE.map((_, i) => `<span>${fa(8 + i)}</span>`).join("")}</div>`;
+      html += `<h3 style="margin-top:14px">شیفت‌ها و رزرو</h3>`;
+      SHIFTS.forEach((s, si) => {
+        const total = reservable(), base = baseReserved(day, si), mineHere = mineRes && mineRes.si === si;
+        const left = Math.max(0, total - base - (mineHere ? 1 : 0));
+        let btn = "";
+        if (isUser) {
+          if (mineHere) btn = `<button class="btn sm danger" data-res="cancel" data-k="${day.key}">لغو رزرو من ✓</button>`;
+          else if (mineRes) btn = `<button class="btn sm" disabled>فقط یک رزرو در روز</button>`;
+          else if (day.i > 30) btn = `<button class="btn sm" disabled>هنوز باز نیست</button>`;
+          else if (left <= 0) btn = `<button class="btn sm" disabled>تکمیل</button>`;
+          else btn = `<button class="btn sm" data-res="book" data-k="${day.key}" data-s="${si}">رزرو صندلی</button>`;
+        }
+        html += `<div class="shift"><span>${s.n}<br><small style="color:var(--muted)">${fa(left)} صندلی خالی از ${fa(total)} صندلی قابل رزرو</small></span>${btn}</div>`;
+      });
+      if (isUser && day.i > 30) html += `<div class="actions"><button class="btn sm ${remind.has(day.key) ? "gold" : "ghost"}" data-res="remind" data-k="${day.key}">${remind.has(day.key) ? "🔔 یادآوری فعال است (لغو)" : "🔔 هنگام باز شدن رزرو یادم بنداز"}</button></div>`;
+      if (!isUser) html += `<div style="font-size:13px;color:var(--muted);margin-top:8px">نمای مدیر: رزروها و تنظیمات از پنل مدیریت قابل مشاهده است.</div>`;
+      box.innerHTML = html;
+    }
+
+    document.addEventListener("click", (e) => {
+      const d = e.target.closest("#v-hall [data-day]"); if (d) { selKey = +d.dataset.day; renderHall(); return; }
+      const r = e.target.closest("[data-res]"); if (r) {
+        const k = +r.dataset.k, a = r.dataset.res, day = dayList().find((x) => x.key === k);
+        if (a === "book" && day) { myRes.push({ key: k, ms: day.d.getTime(), si: +r.dataset.s }); toast("رزرو ثبت شد: " + dateText(day.d) + " · " + SHIFTS[+r.dataset.s].n); }
+        if (a === "cancel") { myRes = myRes.filter((x) => x.key !== k); toast("رزرو لغو شد."); }
+        if (a === "remind") { remind.has(k) ? remind.delete(k) : remind.add(k); toast(remind.has(k) ? "هنگام باز شدن رزرو این روز به شما اطلاع می‌دهیم." : "یادآوری لغو شد."); }
+        renderHall(); return;
+      }
+      const h = e.target.closest("[data-hall]"); if (h) { $("#chat").hidden = true; if (h.dataset.hall) selKey = +h.dataset.hall; go("hall"); return; }
+      const g = e.target.closest("[data-go]"); if (g) { $("#chat").hidden = true; go(g.dataset.go); return; }
+      const s = e.target.closest("[data-sim]"); if (s) { simDays = s.dataset.sim === "0" ? 0 : simDays + +s.dataset.sim; rerender(); }
+    });
+    function rerender() {
+      updSim(); renderAlerts();
+      if (curView === "home") refreshHome(); if (curView === "hall") renderHall();
+      if (curView === "loans") renderLoans(); if (curView === "admin") renderAdmin();
+    }
+
+    /* --- امانت هوشمند --- */
+    const queueOf = (t) => (QUEUE[t] || 0) + (myQueue.has(t) ? 1 : 0);
+    function loanState(l) { const left = Math.round((l.due - today().getTime()) / DAY), late = Math.max(0, -left); return { left, late, fee: late * SET.fee }; }
+    function loanAlertItems() {
+      if (!session || session.role !== "user") return [];
+      const out = [], go = '<button class="btn sm ghost" data-go="loans">مشاهده</button>';
+      loans.forEach((l) => { const s = loanState(l);
+        if (s.late) out.push({ c: "red", h: `🔴 کتاب «${esc(l.title)}» ${fa(s.late)} روز دیرکرد دارد؛ جریمه تا امروز ${fa(s.fee)} تومان.`, btn: go });
+        else if (s.left <= 3) out.push({ c: "orange", h: `🟠 یادآوری: کتاب «${esc(l.title)}» ${s.left === 0 ? "امروز" : "تا " + fa(s.left) + " روز دیگر"} سررسید دارد.`, btn: go }); });
+      myQueue.forEach((t) => { const b = BOOKS.find((x) => x.title === t);
+        if (b && b.status === "موجود") out.push({ c: "green", h: `🟢 کتاب «${esc(t)}» که در صف آن بودید، اکنون موجود است.`, btn: `<button class="btn sm" data-act="borrow" data-t="${esc(t)}">امانت گرفتن</button>` }); });
+      return out;
+    }
+    function allLoans() {
+      return [...MEMBER_LOANS, ...loans.map((l) => ({ member: "کاربر نمونه", title: l.title, due: l.due }))].filter((l) => BOOKS.some((b) => b.title === l.title));
+    }
+    function otherAlertItems() {
+      const out = [];
+      if (session && session.role === "admin") {
+        const n = allLoans().filter((l) => loanState(l).late > 0).length;
+        if (n) out.push({ c: "red", h: `🔴 ${fa(n)} امانت دیرکرد دارد و جریمه آن‌ها به‌صورت خودکار محاسبه می‌شود.`, btn: '<button class="btn sm ghost" data-go="admin">مشاهده</button>' });
+      }
+      const nb = nextBusy();
+      if (nb) out.push({ c: "blue", h: `📅 نزدیک‌ترین روز شلوغ: ${dateText(nb.d)} (پیش‌بینی ${fa(nb.c.pct)}٪) — ${nb.i <= 30 ? "ورود فقط با رزرو؛ رزرو باز است." : openText(nb.d) + "."}`, btn: `<button class="btn sm ghost" data-hall="${nb.key}">مشاهده</button>` });
+      if (session && session.role === "user") remind.forEach((k) => { const x = dayList().find((y) => y.key === k);
+        if (x && x.i <= 30) out.push({ c: "green", h: `🔔 رزرو روز ${dateText(x.d)} باز شد.`, btn: `<button class="btn sm" data-hall="${k}">رزرو کنید</button>` }); });
+      return out;
+    }
+    const alertHtml = (it) => `<div class="al ${it.c}"><span>${it.h}</span>${it.btn || ""}</div>`;
+    function renderAlerts() {
+      const items = [...loanAlertItems(), ...otherAlertItems()].slice(0, 6);
+      $("#alerts").innerHTML = items.length ? `<div class="alerts"><div class="alerts-t">🔔 هشدارهای هوشمند</div>${items.map(alertHtml).join("")}</div>` : "";
+    }
+    function renderLoanAlerts() {
+      const items = loanAlertItems().filter((x) => x.btn.includes("data-go"));
+      $("#loan-alerts").innerHTML = items.length ? items.map(alertHtml).join("") : '<div class="alert-ok">همه امانت‌های شما در موعد مقرر است ✓</div>';
+    }
+
+    /* --- پنل مدیریت: جریمه، یادآوری، تحلیل تقاضا، تنظیمات --- */
+    function renderAdminExtra() {
+      $("#set-seats").value = SET.seats; $("#set-th").value = SET.threshold; $("#set-fee").value = SET.fee;
+      odRows = allLoans().sort((a, b) => a.due - b.due);
+      $("#od-rows").innerHTML = odRows.map((l, i) => { const s = loanState(l), sent = remSent.has(l.member + "|" + l.title);
+        const st = s.late ? `<span class="chip-s red">${fa(s.late)} روز دیرکرد</span>` : s.left <= 3 ? `<span class="chip-s orange">${fa(s.left)} روز مانده</span>` : `<span class="chip-s green">${fa(s.left)} روز مانده</span>`;
+        const act = (s.late || s.left <= 3) ? (sent ? '<span style="color:var(--muted)">ارسال شد ✓</span>' : `<button class="btn sm" data-act="remind" data-i="${i}">ارسال یادآوری</button>`) : "—";
+        return `<tr><td>${esc(l.member)}</td><td>${esc(l.title)}</td><td>${pd(l.due)}</td><td>${st}</td><td>${s.fee ? fa(s.fee) + " تومان" : "—"}</td><td>${act}</td></tr>`; }).join("");
+      const rank = BOOKS.map((b) => ({ b, loan: DEMAND[b.title] || 0, q: queueOf(b.title) })).map((x) => ({ ...x, score: x.loan + x.q * 5 })).sort((a, b) => b.score - a.score).slice(0, 6);
+      const top = rank[0] ? rank[0].score || 1 : 1;
+      $("#demand").innerHTML = rank.map((x) => `<div class="dem"><b>${esc(x.b.title)}</b> <small style="color:var(--muted)">— ${fa(x.loan)} امانت در ترم · ${fa(x.q)} نفر در صف</small>
+        ${(x.q >= 2 || x.score >= top * 0.85) ? ' <span class="chip-s orange">پیشنهاد: تهیه نسخه بیشتر</span>' : ""}
+        <div class="bar"><i style="width:${Math.max(8, Math.round(x.score / top * 100))}%"></i></div></div>`).join("") +
+        '<div style="font-size:12.5px;color:var(--muted)">امتیاز تقاضا = تعداد امانت‌ها + ۵ × تعداد افراد در صف.</div>';
+    }
+    $("#set-save").addEventListener("click", () => {
+      SET.seats = Math.max(20, +$("#set-seats").value || 200);
+      SET.threshold = Math.min(95, Math.max(50, +$("#set-th").value || 75));
+      SET.fee = Math.max(0, +$("#set-fee").value || 0);
+      toast("تنظیمات ذخیره شد و پیش‌بینی‌ها به‌روز شد."); renderAdmin();
+    });
+
+    /* --- دستیار: پاسخ به پرسش‌های ظرفیت و امانت --- */
+    function intentReply(q) {
+      if (/شلوغ|خلوت|ظرفیت|سالن|رزرو|صندلی/.test(q)) {
+        const t = dateAt(0), c = crowd(t), nb = nextBusy();
+        let h = c.closed ? "امروز سالن مطالعه تعطیل است." : `امروز (${dateText(t)}) پیش‌بینی اشغال سالن <strong>${fa(c.pct)}٪</strong> است؛ ${levelOf(c.pct).t}.`;
+        if (nb) h += `<br>نزدیک‌ترین روز شلوغ: <strong>${dateText(nb.d)}</strong> (${fa(nb.c.pct)}٪) — ${nb.i <= 30 ? "رزرو همین حالا باز است." : openText(nb.d) + "."}`;
+        return h + `<div class="actions"><button class="btn sm" data-hall="${nb ? nb.key : ""}">دیدن ظرفیت و رزرو</button></div>`;
+      }
+      if (/جریمه|دیرکرد|سررسید|تمدید|امانت.?های من/.test(q)) {
+        if (session && session.role === "admin") { const n = allLoans().filter((l) => loanState(l).late > 0).length; return `در حال حاضر ${fa(n)} امانت دیرکرد دارد. جزئیات در پنل مدیریت است.<div class="actions"><button class="btn sm" data-go="admin">رفتن به پنل مدیریت</button></div>`; }
+        const n = loans.length, late = loans.filter((l) => loanState(l).late > 0);
+        const fee = late.reduce((s, l) => s + loanState(l).fee, 0);
+        return `شما ${fa(n)} کتاب امانت دارید.` + (late.length ? ` ${fa(late.length)} مورد دیرکرد دارد و جریمه تا امروز ${fa(fee)} تومان است.` : " هیچ دیرکردی ندارید.") + ` هر کتاب را یک بار می‌توانید ۷ روز تمدید کنید.<div class="actions"><button class="btn sm" data-go="loans">رفتن به امانت‌های من</button></div>`;
+      }
+      return null;
+    }
+
+    function seedDemo() {
+      const T = today().getTime(), B = (i) => BOOKS[i].title;
+      [[1, 2], [16, -3], [20, 9]].forEach(([i, off]) => { loans.push({ title: B(i), due: T + off * DAY, renewed: false }); setStatus(B(i), "امانت"); });
+      MEMBER_LOANS = [{ member: "علی احمدی", title: B(5), due: T - 6 * DAY }, { member: "سارا کریمی", title: B(10), due: T + 1 * DAY }, { member: "مینا رحیمی", title: B(23), due: T - 2 * DAY }];
+      QUEUE[B(5)] = 2; QUEUE[B(10)] = 1; QUEUE[B(16)] = 1;
+      const fixed = { 3: 58, 0: 47, 8: 41, 7: 36, 5: 52, 20: 44, 1: 38, 15: 33 };
+      BOOKS.forEach((b, i) => { DEMAND[b.title] = fixed[i] || ((i * 37) % 21) + 6; });
+    }
+
+    /* ---------- شروع ---------- */
+    seedDemo(); resetForm();
+    session = loadSession();
+    if (session) enterApp();
+  
+/* ===== ارتقا: امکانات جدید ===== */
+(function(){
+  const favs = new Set();
+  const F = { cat: "", level: "", avail: false, fav: false, sort: "rel" };
+  const root = document.documentElement;
+  try { const t = localStorage.getItem("lib_theme"); if (t) root.dataset.theme = t; } catch (e) {}
+
+  // دکمه حالت تیره
+  const tb = document.createElement("button");
+  tb.type = "button"; tb.className = "icon-btn"; tb.title = "تغییر حالت تیره/روشن";
+  const syncT = () => (tb.textContent = root.dataset.theme === "dark" ? "☀️" : "🌙");
+  tb.onclick = () => { root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark"; try { localStorage.setItem("lib_theme", root.dataset.theme); } catch (e) {} syncT(); };
+  syncT();
+  $(".topbar .who").before(tb);
+
+  // کارت‌های آمار
+  const hero = $("#v-home .hero");
+  const kp = document.createElement("div"); kp.className = "kpis"; hero.before(kp);
+  function kpis() {
+    const avail = PREPARED.filter((b) => b.status === "موجود").length;
+    const cats = new Set(PREPARED.map((b) => b.category)).size;
+    kp.innerHTML = [[PREPARED.length, "کتاب در فهرست"], [avail, "قابل امانت"], [cats, "دسته‌بندی"], [session && session.role !== "admin" ? loans.length : favs.size, session && session.role !== "admin" ? "امانت‌های شما" : "علاقه‌مندی‌ها"]]
+      .map(([n, l]) => `<div class="kpi"><b>${fa(n)}</b><span>${l}</span></div>`).join("");
+  }
+
+  // نوار فیلتر
+  const bar = document.createElement("div"); bar.className = "filters";
+  bar.innerHTML = `<select id="f-cat" aria-label="دسته"></select>
+    <select id="f-level" aria-label="سطح"><option value="">همه سطح‌ها</option>${["مقدماتی","متوسط","پیشرفته","عمومی","کودک"].map((x) => `<option>${x}</option>`).join("")}</select>
+    <button type="button" class="fchip" id="f-av">فقط موجود</button>
+    <button type="button" class="fchip" id="f-fav">♥ علاقه‌مندی‌ها</button>
+    <select id="f-sort" aria-label="مرتب‌سازی"><option value="rel">مرتب‌سازی: پیش‌فرض</option><option value="title">عنوان (الفبا)</option><option value="year">جدیدترین</option></select>`;
+  $(".search-panel").appendChild(bar);
+  const fillCats = () => { $("#f-cat").innerHTML = '<option value="">همه دسته‌ها</option>' + [...new Set(PREPARED.map((b) => b.category))].map((c) => `<option>${esc(c)}</option>`).join(""); $("#f-cat").value = F.cat; };
+  bar.addEventListener("change", (e) => { F.cat = $("#f-cat").value; F.level = $("#f-level").value; F.sort = $("#f-sort").value; again(); });
+  $("#f-av").onclick = (e) => { F.avail = !F.avail; e.currentTarget.classList.toggle("on", F.avail); again(); };
+  $("#f-fav").onclick = (e) => { F.fav = !F.fav; e.currentTarget.classList.toggle("on", F.fav); again(); };
+  function again() { lastView.mode === "search" ? (lastView.items = lastView.items) : 0; refreshHome(); }
+
+  // فیلتر روی render موجود
+  const baseRender = render;
+  render = function (items, mode) {
+    let list = items.filter((it) => (!F.cat || it.book.category === F.cat) && (!F.level || it.book.level === F.level) && (!F.avail || it.book.status === "موجود") && (!F.fav || favs.has(it.book.title)));
+    if (F.sort === "title") list = [...list].sort((a, b) => a.book.title.localeCompare(b.book.title, "fa"));
+    if (F.sort === "year") list = [...list].sort((a, b) => String(b.book.year).localeCompare(String(a.book.year)));
+    baseRender(list, mode);
+    results.querySelectorAll(".card").forEach((c, i) => {
+      const t = list[i] && list[i].book.title; if (!t) return;
+      const b = document.createElement("button"); b.type = "button"; b.className = "fav" + (favs.has(t) ? " on" : ""); b.dataset.fav = t;
+      b.setAttribute("aria-label", "افزودن به علاقه‌مندی‌ها"); b.textContent = favs.has(t) ? "♥" : "♡"; c.appendChild(b);
+    });
+    fillCats(); kpis();
+  };
+  results.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-fav]"); if (!b) return;
+    const t = b.dataset.fav; favs.has(t) ? favs.delete(t) : favs.add(t);
+    toast(favs.has(t) ? "به علاقه‌مندی‌ها اضافه شد." : "از علاقه‌مندی‌ها حذف شد.");
+    refreshHome();
+  });
+
+  // خروجی CSV در پنل مدیریت
+  const csvBtn = document.createElement("button");
+  csvBtn.type = "button"; csvBtn.className = "btn sm ghost"; csvBtn.textContent = "خروجی CSV فهرست کتاب‌ها";
+  $("#v-admin .stats").after(csvBtn);
+  csvBtn.onclick = () => {
+    const q = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
+    const rows = [["عنوان","نویسنده","دسته","سطح","سال","قفسه","وضعیت"], ...PREPARED.map((b) => [b.title, b.author, b.category, b.level, b.year, b.shelf, b.status])];
+    const blob = new Blob(["\ufeff" + rows.map((r) => r.map(q).join(",")).join("\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "library-books.csv"; a.click();
+    toast("فایل CSV ساخته شد.");
+  };
+
+  // میان‌بر: / برای جست‌وجو
+  document.addEventListener("keydown", (e) => { if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !$("#v-home").hidden) { e.preventDefault(); qEl.focus(); } });
+})();
+
+/* ===== اشتراک یک‌ساله و رزرو قرائت‌خانه با تعرفه، فصل شلوغ و جریمه غیبت ===== */
+(function(){
+  const PRICE = { day: 30000, week: 25000, month: 20000, night: 30000, noShow: 300000 }; // تومان
+  const PLANS = { day: { t: "روزانه", d: 1, r: PRICE.day }, week: { t: "هفتگی", d: 7, r: PRICE.week }, month: { t: "ماهانه", d: 30, r: PRICE.month } };
+  const sub = { start: today().getTime() - 85 * DAY, days: 365 };
+  const bookings = []; let ledger = 0, paid = 0;
+  const st = { plan: "day", off: 1, night: false };
+  const end = () => sub.start + sub.days * DAY;
+  const left = () => Math.round((end() - today().getTime()) / DAY);
+  const tm = (n) => fa(n) + " تومان";
+  const fc = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+  const en = (v) => String(v).replace(/[۰-۹]/g, (d) => "۰۱۲۳۴۵۶۷۸۹".indexOf(d)).replace(/[٠-٩]/g, (d) => "٠١٢٣٤٥٦٧٨٩".indexOf(d)).trim();
+  const panel = document.createElement("div"); panel.id = "sub-panel";
+  $("#v-hall .hall-grid").before(panel);
+  const chip = document.createElement("span"); chip.className = "subchip"; $(".topbar .who").before(chip);
+
+  // نزدیک روزهای شلوغ (۳ روز قبل و بعد از بازه) فقط رزرو روزانه آزاد است
+  const busyNear = (L, off, d) => { for (let i = Math.max(0, off - 3); i <= Math.min(59, off + d + 2); i++) if (L[i] && L[i].req) return true; return false; };
+  const idxOf = (b) => Math.round((today().getTime() - b.s) / DAY);
+  const missedOf = (b) => { let n = 0; const t = idxOf(b); for (let i = 0; i < b.d && i < t; i++) if (!b.chk.includes(i)) n++; return n; };
+  const finesTotal = () => ledger + bookings.reduce((a, b) => a + missedOf(b) * PRICE.noShow, 0);
+  const owed = () => Math.max(0, finesTotal() - paid);
+
+  function calc() {
+    const pl = PLANS[st.plan], rate = st.night ? PRICE.night : pl.r;
+    const s = today().getTime() + st.off * DAY, e = s + (pl.d - 1) * DAY;
+    return { pl, rate, cost: pl.d * rate, s, e, over: e > end() };
+  }
+  function renderSub() {
+    const admin = session && session.role === "admin";
+    panel.hidden = admin; chip.hidden = admin; if (admin) return;
+    const L = dayList(), ok = (k) => k === "day" || !busyNear(L, st.off, PLANS[k].d);
+    if (!ok(st.plan)) st.plan = "day";
+    const D = Math.max(0, left()), pct = Math.min(100, Math.round(D / sub.days * 100));
+    chip.textContent = D ? "اشتراک: " + fa(D) + " روز" : "اشتراک منقضی شده";
+    const c = calc(), cls = D <= 0 ? "bad" : D <= 30 ? "warn" : "", fines = owed();
+    const lockedAny = !ok("week") || !ok("month");
+    panel.innerHTML = `<div class="sub-grid">
+      <div class="panel"><h3>اشتراک یک‌ساله کتابخانه</h3>
+        <div class="sub-big">${fa(D)} روز</div>
+        <div class="sub-bar ${cls}"><i style="width:${pct}%"></i></div>
+        <p class="rule-note" style="margin:0 0 10px">${D > 0 ? "از اشتراک شما " + fa(D) + " روز باقی مانده؛ پایان اعتبار: " + pd(end()) : "اشتراک شما تمام شده است؛ برای امانت و رزرو باید تمدید کنید."}${D > 0 && D <= 30 ? " <b>کمتر از ۳۰ روز مانده؛ زمان تمدید است.</b>" : ""}</p>
+        <button type="button" class="btn sm gold" data-sub="renew">تمدید یک‌ساله</button>
+        ${fines ? `<div class="fine-box">جریمه عدم حضور: <b>${tm(fines)}</b><br><small>تا تسویه، رزرو جدید ممکن نیست.</small><br><button type="button" class="btn sm" data-sub="pay" style="margin-top:8px">تسویه جریمه</button></div>` : ""}</div>
+      <div class="panel"><h3>رزرو قرائت‌خانه و محاسبه هزینه</h3>
+        <div class="plans">${Object.entries(PLANS).map(([k, p]) => `<button type="button" class="plan ${st.plan === k ? "on" : ""}" data-plan="${k}" ${ok(k) ? "" : "disabled"}><b>${p.t}</b><small>روزی ${fa(p.r)} تومان<br>${ok(k) ? (p.d > 1 ? fa(p.d) + " روز" : "یک روز") : "غیرفعال؛ نزدیک روزهای شلوغ"}</small></button>`).join("")}</div>
+        ${lockedAny ? '<p class="busy-note">این بازه به روزهای شلوغ (امتحانات) نزدیک است؛ فقط رزرو روزانه فعال است. برای رزرو هفتگی یا ماهانه تاریخ شروع را به روزهای خلوت‌تر ببرید.</p>' : ""}
+        <div class="form-grid">
+          <div><label for="c-start">شروع از</label><select class="field" id="c-start">${Array.from({ length: 30 }, (_, i) => `<option value="${i}" ${i === st.off ? "selected" : ""}>${i === 0 ? "امروز" : dateText(dateAt(i))}${L[i] && L[i].req ? " (شلوغ)" : ""}</option>`).join("")}</select></div>
+          <div><label for="c-time">ساعت استفاده</label><select class="field" id="c-time"><option value="0" ${st.night ? "" : "selected"}>روزانه (تعرفه ${PLANS[st.plan].t})</option><option value="1" ${st.night ? "selected" : ""}>شبانه، از ساعت ۱۸ به بعد (هر شب ${fa(PRICE.night)})</option></select></div>
+        </div>
+        <div class="calc-total">${c.pl.d > 1 ? fa(c.pl.d) + " روز" : "۱ روز"} × ${tm(c.rate)} = <b>${tm(c.cost)}</b><br><small>${pd(c.s)} تا ${pd(c.e)}</small></div>
+        <p class="busy-note" style="background:transparent;border-style:dashed">اگر در روز رزرو حاضر نشوید و کد ورود ثبت نشود، به‌خاطر هدر رفتن صندلی برای هر روز <b>${tm(PRICE.noShow)}</b> جریمه می‌شود.</p>
+        ${c.over ? '<div class="calc-warn">این بازه از پایان اشتراک شما بیشتر است؛ اول اشتراک را تمدید کنید.</div>' : ""}
+        <button type="button" class="btn" data-sub="book" ${c.over || D <= 0 || fines ? "disabled" : ""}>ثبت رزرو</button></div></div>
+      ${bookings.length ? `<div class="panel"><h3>رزروهای قرائت‌خانه من</h3><div class="tbl-wrap"><table><thead><tr><th>نوع</th><th>بازه</th><th>هزینه</th><th>وضعیت حضور</th><th>کد ورود</th><th>جریمه</th><th></th></tr></thead><tbody>${bookings.map((b, i) => {
+        const t = idxOf(b), m = missedOf(b), today_ok = t >= 0 && t < b.d, done = b.chk.includes(t);
+        const state = t < 0 ? "شروع " + fa(-t) + " روز دیگر" : t >= b.d ? "پایان‌یافته" : done ? "امروز: ورود ثبت شد ✓" : "امروز: منتظر ثبت ورود";
+        const entry = today_ok && !done ? `<input class="field" id="chk-${i}" placeholder="کد ۴رقمی" style="width:96px;padding:6px 8px" inputmode="numeric"> <button type="button" class="btn sm" data-sub="chk" data-i="${i}">ثبت ورود</button>` : `<code>${fc(b.code)}</code>`;
+        return `<tr><td>${b.t}${b.night ? " (شبانه)" : ""}</td><td>${pd(b.s)} تا ${pd(b.e)}</td><td>${tm(b.cost)}</td><td>${state}</td><td>${entry}${today_ok && !done ? `<br><small>کد این رزرو: ${fc(b.code)}</small>` : ""}</td><td>${m ? '<span class="status-no">' + fa(m) + " روز غیبت: " + tm(m * PRICE.noShow) + "</span>" : "—"}</td><td><button type="button" class="btn sm ghost" data-sub="cancel" data-i="${i}">لغو</button></td></tr>`; }).join("")}</tbody></table></div><p class="rule-note" style="margin:10px 0 0">جمع هزینه رزروها: <b>${tm(bookings.reduce((a, b) => a + b.cost, 0))}</b></p></div>` : ""}`;
+  }
+  panel.addEventListener("click", (e) => {
+    const p = e.target.closest("[data-plan]"); if (p) { st.plan = p.dataset.plan; renderSub(); return; }
+    const b = e.target.closest("[data-sub]"); if (!b) return;
+    const k = b.dataset.sub, i = +b.dataset.i;
+    if (k === "renew") { sub.days += 365; toast("اشتراک یک سال تمدید شد."); }
+    if (k === "pay") { paid = finesTotal(); toast("جریمه تسویه شد."); }
+    if (k === "book") { const c = calc(); bookings.push({ t: c.pl.t, s: c.s, e: c.e, d: c.pl.d, cost: c.cost, night: st.night, code: Math.floor(1000 + Math.random() * 9000), chk: [] }); toast("رزرو ثبت شد؛ هزینه: " + tm(c.cost)); }
+    if (k === "chk") {
+      const bk = bookings[i], v = en(panel.querySelector("#chk-" + i).value);
+      if (v !== String(bk.code)) { toast("کد ورود اشتباه است."); return; }
+      bk.chk.push(idxOf(bk)); toast("ورود شما ثبت شد.");
+    }
+    if (k === "cancel") {
+      const m = missedOf(bookings[i]); ledger += m * PRICE.noShow; bookings.splice(i, 1);
+      toast(m ? "رزرو لغو شد؛ جریمه غیبت‌های قبلی باقی می‌ماند." : "رزرو لغو شد.");
+    }
+    renderSub();
+  });
+  panel.addEventListener("change", (e) => {
+    if (e.target.id === "c-start") { st.off = +e.target.value; const was = st.plan; renderSub(); if (was !== st.plan) toast("نزدیک روزهای شلوغ فقط رزرو روزانه فعال است."); return; }
+    if (e.target.id !== "c-time") return;
+    st.night = e.target.value === "1"; renderSub();
+  });
+  window.LIBR = { bookings, idxOf };
+  const rh = renderHall, rr = rerender, gg = go;
+  renderHall = function () { rh(); renderSub(); };
+  rerender = function () { rr(); renderSub(); };
+  go = function (v) { gg(v); renderSub(); };
+})();
+
+/* ===== علامت‌گذاری کتاب‌های امانت‌شده + زمان تقریبی بازگشت ===== */
+(function(){
+  const t0 = today().getTime();
+  [BOOKS, PREPARED].forEach((arr) => arr.forEach((b) => { if (b.backDays) b.backAt = t0 + b.backDays * DAY; }));
+  const etaText = (b) => {
+    const n = Math.round((b.backAt - today().getTime()) / DAY);
+    return n <= 0 ? "به‌زودی (تا یکی دو روز دیگر)" : "تقریباً " + fa(n) + " روز دیگر";
+  };
+  const prev = render;
+  render = function (items, mode) {
+    prev(items, mode);
+    results.querySelectorAll(".card").forEach((c) => {
+      const h = c.querySelector("h2"); if (!h) return;
+      const b = PREPARED.find((x) => x.title === h.textContent);
+      if (!b || !b.backAt || b.status !== "امانت" || isMine(b.title)) return;
+      c.classList.add("lent");
+      const badge = document.createElement("span"); badge.className = "lent-badge"; badge.textContent = "امانت شده"; c.appendChild(badge);
+      const st = c.querySelector(".status-no"); if (st) st.textContent = "قبلاً امانت گرفته شده";
+      const box = document.createElement("div"); box.className = "back-eta";
+      box.innerHTML = "این کتاب قبلاً توسط عضو دیگری امانت گرفته شده و <b>" + etaText(b) + "</b> به مخزن برمی‌گردد.";
+      const act = c.querySelector(".actions"); act.before(box);
+      if (session && session.role !== "admin") act.innerHTML = '<button type="button" class="btn sm ghost" disabled>فعلاً قابل امانت نیست</button>';
+    });
+  };
+})();
+
+/* ===== جست‌وجو در هدر + ویترین صفحه اصلی ===== */
+(function(){
+  const fm = document.createElement("form"); fm.className = "hsearch"; fm.setAttribute("role", "search");
+  fm.innerHTML = `<input id="h-q" type="search" list="h-list" placeholder="جست‌وجوی کتاب…  ( / )" autocomplete="off" aria-label="جست‌وجوی کتاب"><button type="submit" aria-label="جست‌وجو">🔍</button><datalist id="h-list">${PREPARED.map((b) => `<option value="${esc(b.title)}">`).join("")}</datalist>`;
+  $(".topbar .ask-btn").before(fm);
+  const hq = $("#h-q"), panelEl = $(".search-panel");
+  const runSearch = (v) => { go("home"); qEl.value = v; search(); panelEl.scrollIntoView({ block: "start" }); };
+  fm.addEventListener("submit", (e) => { e.preventDefault(); const v = hq.value.trim(); if (v) { runSearch(v); hq.blur(); } });
+  document.addEventListener("keydown", (e) => { if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !$("#app").hidden) { e.preventDefault(); hq.focus(); } });
+
+  // ویترین
+  const hero = $("#v-home .hero"), H = [150, 172, 138, 180, 160, 128, 170, 145, 185, 135, 165, 150, 175, 140];
+  hero.innerHTML = `<div><h1>هر کتابی را با زبان خودتان پیدا کنید</h1>
+    <p>موضوع را همان‌طور که فکر می‌کنید بنویسید؛ نیازی به دانستن نام کتاب نیست. سامانه نزدیک‌ترین کتاب‌ها را پیدا می‌کند، موجودی را نشان می‌دهد و در همان‌جا امانت یا نوبت‌گیری ممکن است.</p>
+    <div class="hero-cta"><button type="button" class="btn gold" data-h="search">جست‌وجوی کتاب</button><button type="button" class="btn ghost" data-h="hall">رزرو قرائت‌خانه</button></div></div>
+    <div class="shelf">${PREPARED.slice(0, 14).map((b, i) => `<button type="button" class="spine" style="height:${H[i]}px;background:${b.color}" data-spine="${esc(b.title)}" title="${esc(b.title)}">${esc(b.title)}</button>`).join("")}</div>`;
+  const tiles = document.createElement("div"); tiles.className = "tiles";
+  tiles.innerHTML = `<button type="button" class="tile" data-h="search"><i>🔎</i><b>جست‌وجوی معنایی</b><span>موضوع یا نیازتان را بنویسید؛ نتیجه‌ها با درصد تطابق مرتب می‌شوند.</span></button>
+    <button type="button" class="tile" data-h="hall"><i>🪑</i><b>رزرو قرائت‌خانه</b><span>روزانه، هفتگی و ماهانه، همراه با پیش‌بینی شلوغی ۶۰ روز آینده.</span></button>
+    <button type="button" class="tile" data-h="loans"><i>⏳</i><b>امانت و یادآوری</b><span>سررسید، تمدید، صف انتظار و هشدار دیرکرد در یک‌جا.</span></button>`;
+  hero.after(tiles); const k = $(".kpis"); if (k) tiles.after(k); (k || tiles).after($("#alerts"));
+  $("#v-home").addEventListener("click", (e) => {
+    const sp = e.target.closest("[data-spine]"); if (sp) { runSearch(sp.dataset.spine); return; }
+    const h = e.target.closest("[data-h]"); if (!h) return;
+    const t = h.dataset.h;
+    if (t === "search") { panelEl.scrollIntoView({ block: "start" }); qEl.focus(); }
+    else go(t === "loans" && session && session.role === "admin" ? "admin" : t);
+  });
+})();
+
+/* ===== سکوت‌سنج لحظه‌ای + دکمه استراحت صندلی ===== */
+(function(){
+  const ZONES = [
+    { n: "سالن سکوت مطلق", base: 10, k: .22, d: "گفتگو و تلفن ممنوع" },
+    { n: "سالن مطالعه عمومی", base: 22, k: .42, d: "زمزمهٔ آرام مجاز است" },
+    { n: "تالار مطالعهٔ شبانه (۱۸ تا ۲۲)", base: 14, k: .28, d: "مناسب بعد از کلاس‌ها" },
+    { n: "اتاق‌های گروهی", base: 42, k: .5, d: "کار تیمی و بحث" }
+  ];
+  const NEED = { quiet: [0, 2], normal: [1, 0], group: [3] };
+  let rep = ZONES.map((_, i) => [[3, 0], [1, 2], [0, 0], [2, 5]][i]); // [ساکته، شلوغه]
+  let sent = new Set(), repDay = ymd(today()), need = "quiet";
+  const brk = { on: false, end: 0, len: 0, used: 0, day: ymd(today()), released: false };
+  const box = document.createElement("div"); box.id = "quiet-panel";
+  $("#sub-panel").after(box);
+
+  const level = (z, i) => { const c = crowd(today()), pct = c.closed ? 0 : c.pct; const adj = Math.max(-20, Math.min(20, (rep[i][1] - rep[i][0]) * 4)); return Math.round(Math.max(3, Math.min(98, z.base + pct * z.k + adj))); };
+  const lab = (v) => v < 30 ? ["ساکت", "q"] : v < 55 ? ["متوسط", "m"] : ["پرسروصدا", "l"];
+  const resetDay = () => { const k = ymd(today()); if (k !== repDay) { repDay = k; sent = new Set(); } if (k !== brk.day) { brk.day = k; brk.used = 0; brk.on = false; brk.released = false; } };
+  const mySeat = () => { const L = window.LIBR; return L && L.bookings.find((b) => { const t = L.idxOf(b); return t >= 0 && t < b.d && b.chk.includes(t); }); };
+  const fast = () => !$("#brk-fast") || $("#brk-fast").checked;
+
+  function seatHtml() {
+    if (!mySeat()) return `<p class="rule-note" style="margin:0">برای استفاده از دکمهٔ استراحت، اول باید رزرو داشته باشید و ورود امروز را (با کد ورود) ثبت کنید.</p>`;
+    if (brk.released) return `<div class="rec">مهلت استراحت تمام شد و صندلی برای نفر بعدی در صف آزاد شد. حضور امروز شما ثبت‌شده می‌ماند و جریمه نمی‌شوید.</div>`;
+    if (brk.on) { const left = Math.max(0, brk.end - Date.now()), pct = Math.round(left / brk.len * 100), virt = brk.f ? left * 60 : left, mins = Math.floor(virt / 60000), secs = Math.floor(virt / 1000) % 60;
+      return `<div class="brk"><div class="brk-clock">${fa(String(mins).padStart(2, "0"))}:${fa(String(secs).padStart(2, "0"))}</div><div class="brk-bar"><i style="width:${pct}%"></i></div><div class="rule-note" style="margin:0">صندلی شما در حال استراحت است؛ تا پایان مهلت برای شما نگه داشته می‌شود و بعد آزاد می‌شود.</div><div><button type="button" class="btn gold" data-brk="back">برگشتم</button></div></div>`; }
+    return `<div class="brk"><div class="rule-note" style="margin:0">صندلی امروز شما فعال است (ورود ثبت شده). برای غذا، نماز یا قدم‌زدن، به‌جای گذاشتن کیف روی میز، استراحت را ثبت کنید تا صندلی ۳۰ دقیقه برایتان بماند.</div><div class="pill-row"><button type="button" class="btn" data-brk="go" ${brk.used >= 3 ? "disabled" : ""}>☕ رفتم استراحت (۳۰ دقیقه)</button><span class="lvl">استراحت‌های امروز: ${fa(brk.used)} از ۳</span></div></div>`;
+  }
+  function render() {
+    resetDay();
+    const admin = session && session.role === "admin", L = dayList(), c = crowd(today());
+    const lv = ZONES.map(level), cand = NEED[need], best = cand.reduce((a, i) => (lv[i] < lv[a] ? i : a), cand[0]);
+    const week = L.slice(0, 7).filter((x) => !x.c.closed).sort((a, b) => a.c.pct - b.c.pct)[0];
+    box.innerHTML = `<div class="panel"><h3>سکوت‌سنج لحظه‌ای سالن‌ها</h3>
+      <p class="rule-note" style="margin:0">${c.closed ? "امروز کتابخانه تعطیل است؛ مقدارها بر اساس گزارش‌های کاربران است." : "سطح سروصدا از پیش‌بینی شلوغی امروز و گزارش‌های دانشجوهای حاضر در سالن ساخته می‌شود."}</p>
+      <div class="pill-row" style="margin-top:10px"><label for="q-need" style="margin:0">امروز چه می‌خواهید؟</label>
+        <select class="field" id="q-need" style="width:auto"><option value="quiet" ${need === "quiet" ? "selected" : ""}>سکوت کامل برای تمرکز</option><option value="normal" ${need === "normal" ? "selected" : ""}>مطالعهٔ معمولی</option><option value="group" ${need === "group" ? "selected" : ""}>کار گروهی</option></select></div>
+      <div class="rec">پیشنهاد الان: <b>${ZONES[best].n}</b> (${lab(lv[best])[0]})${week ? ` · ساکت‌ترین روز این هفته: ${dateText(week.d)} (پیش‌بینی شلوغی ${fa(week.c.pct)}٪)` : ""}</div>
+      <div class="zones">${ZONES.map((z, i) => { const [t, k] = lab(lv[i]), n = rep[i][0] + rep[i][1]; return `<div class="zone ${i === best ? "best" : ""}"><b>${z.n}<span class="lvl ${k}">${t}</span></b><small>${z.d}</small><div class="meter"><i style="right:${lv[i]}%"></i></div><small>سطح سروصدا: ${fa(lv[i])}٪ · ${fa(n)} گزارش</small>
+        <div class="rep"><button type="button" class="btn sm ghost" data-rep="${i}:0" ${sent.has(i) ? "disabled" : ""}>🤫 اینجا ساکته</button><button type="button" class="btn sm ghost" data-rep="${i}:1" ${sent.has(i) ? "disabled" : ""}>🔊 شلوغه</button></div></div>`; }).join("")}</div></div>
+      ${admin ? "" : `<div class="panel"><h3>دکمهٔ استراحت صندلی</h3><div id="brk-card">${seatHtml()}</div><label style="margin:12px 0 0;font-weight:400"><input type="checkbox" id="brk-fast" ${brk.fast === false ? "" : "checked"}> سرعت نمایشی (هر ثانیه یک دقیقه، مخصوص ارائه)</label></div>`}`;
+  }
+  box.addEventListener("click", (e) => {
+    const r = e.target.closest("[data-rep]"), b = e.target.closest("[data-brk]");
+    if (r) { const [i, t] = r.dataset.rep.split(":").map(Number); rep[i][t]++; sent.add(i); toast("گزارش شما ثبت شد؛ ممنون."); render(); }
+    if (b) {
+      if (b.dataset.brk === "go") { brk.f = fast(); brk.len = 30 * (brk.f ? 1000 : 60000); brk.end = Date.now() + brk.len; brk.on = true; brk.used++; toast("استراحت شروع شد؛ صندلی شما ۳۰ دقیقه نگه داشته می‌شود."); }
+      if (b.dataset.brk === "back") { brk.on = false; toast("خوش برگشتید؛ صندلی‌تان سر جایش است."); }
+      render();
+    }
+  });
+  box.addEventListener("change", (e) => { if (e.target.id === "q-need") { need = e.target.value; render(); } if (e.target.id === "brk-fast") brk.fast = e.target.checked; });
+  $("#sub-panel").addEventListener("click", () => setTimeout(render, 0)); // پس از ثبت ورود یا رزرو، کارت استراحت به‌روز شود
+  setInterval(() => {
+    if (!brk.on) return;
+    if (brk.end - Date.now() <= 0) { brk.on = false; brk.released = true; toast("مهلت استراحت تمام شد؛ صندلی آزاد شد."); render(); return; }
+    const c = $("#brk-card"); if (c) c.innerHTML = seatHtml();
+  }, 250);
+  const rh = renderHall, rr = rerender, gg = go;
+  renderHall = function () { rh(); render(); };
+  rerender = function () { rr(); render(); };
+  go = function (v) { gg(v); render(); };
+})();
+</script>
+</body>
+</html>
